@@ -14,7 +14,7 @@ Arch:  LSB;label=32;scalar=64
 
 위 Build 문자열은 바이너리가 출력한 값을 그대로 기록했다. 문자열의 날짜를 새 설치일이나 전체 소스의 최신 커밋 날짜로 해석하지 않는다.
 
-- 솔버 실행 로그 (원본 PC 보관) `runs/openfoam_install_20261102/solver_help.log`
+- 솔버 실행 로그 (여기 PC에 보관) `runs/openfoam_install_20261102/solver_help.log`
 - [실행 시각·종료 코드](../runs/openfoam_install_20261102/solver_help.log.json)
 - [설치 출처·해시 기록](../runs/openfoam_install_20261102/install_manifest.json)
 

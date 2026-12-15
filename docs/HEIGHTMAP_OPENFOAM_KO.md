@@ -79,7 +79,7 @@ OpenFOAM 솔버가 정상 종료했고 2,000회를 완료했다. CPU 직렬 솔�
 
 - [최종 수치와 검사](../outputs/decoded_2110_cfd_20261109/summary.json)
 - [형상 변환 확인](../outputs/decoded_2110_cfd_20261109/geometry_validation.json)
-- 솔버 원본 로그 (원본 PC 보관) `runs/decoded_2110_cfd_20261109/logs/solver.log`
+- 솔버 원본 로그 (여기 PC에 보관) `runs/decoded_2110_cfd_20261109/logs/solver.log`
 - [실행 단계 기록](../runs/decoded_2110_cfd_20261109/pipeline.json)
 
 ![실제 계산 결과](../outputs/decoded_2110_cfd_20261109/heightmap_cfd_results.png)

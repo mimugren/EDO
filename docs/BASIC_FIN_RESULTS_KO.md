@@ -69,7 +69,7 @@
 - [수렴 CSV](../outputs/basic_fin_20261102/convergence.csv)
 - [입력 및 격자 SHA256](../outputs/basic_fin_20261102/input_hashes.json)
 - [완료 기록](../runs/basic_fin_20261102/completed.json)
-- 솔버 로그 (원본 PC 보관) `runs/basic_fin_20261102/logs/solver_attempt02.log`
+- 솔버 로그 (여기 PC에 보관) `runs/basic_fin_20261102/logs/solver_attempt02.log`
 - [실행 시각과 시간](../runs/basic_fin_20261102/logs/solver_attempt02.log.json)
 - [설치 출처·해시](../docs/OPENFOAM_SETUP_KO.md)
 

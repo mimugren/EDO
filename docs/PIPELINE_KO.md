@@ -4,7 +4,7 @@
 
 ## 준비와 실행
 
-현재 PC에는 프로젝트 전용 `.venv`와 OpenFOAM이 준비되어 있다. 프로젝트 밖의 Python·PATH·드라이버는 수정하지 않는다.
+여기 PC에는 프로젝트 전용 `.venv`와 OpenFOAM이 준비되어 있다. 프로젝트 밖의 Python·PATH·드라이버는 수정하지 않는다.
 
 ```powershell
 Set-Location C:\26\EDO

@@ -2,7 +2,7 @@
 
 잠재변수 `z`에서 핀 구조를 만들고, 그 구조를 사람이 해석할 수 있는 특징으로 요약하는 설계 과제다. 핀 개수와 다음 학습 방식은 아직 정하지 않았다.
 
-**[현재 PC에서 다른 PC의 CPU와 RAM으로 계산하기](docs/SECOND_PC_KO.md)** · [VAE 형상 생성](VAE/prepare_cfd_grid.py) · [형상 특징 계산](VAE/share/code25/feats25.py) · [기존 CFD 결과표](outputs/vae_grid_cfd_20261209/results.csv)
+**[여기 PC에서 지시하고 저기 PC에서 계산하기](docs/SECOND_PC_KO.md)** · [VAE 형상 생성](VAE/prepare_cfd_grid.py) · [형상 특징 계산](VAE/share/code25/feats25.py) · [기존 CFD 결과표](outputs/vae_grid_cfd_20261209/results.csv)
 
 ![기존 VAE로 생성한 형상 배열](outputs/vae_grid_cfd_20261209/heightmap_grid.png)
 
@@ -40,7 +40,7 @@ NVIDIA RTX PRO 6000 Blackwell Server Edition의 공랭 기준점으로 600 W 정
 
 - [결과 설명과 조건](docs/BASIC_FIN_RESULTS_KO.md)
 - [원본 결과 JSON](outputs/basic_fin_20261102/summary.json)
-- 실제 솔버 로그 (원본 PC 보관) `runs/basic_fin_20261102/logs/solver_attempt02.log`
+- 실제 솔버 로그 (여기 PC에 보관) `runs/basic_fin_20261102/logs/solver_attempt02.log`
 - [완료 기록](runs/basic_fin_20261102/completed.json)
 - [설치 기록](docs/OPENFOAM_SETUP_KO.md)
 
@@ -79,7 +79,7 @@ Set-Location C:\26\EDO
 
 ## 이번 작업 범위
 
-- 한국어 POC 제안 PPT (11장) (원본 PC 보관) `outputs/heat_sink_poc_presentation_20261102/방열판_최적설계_POC_제안_완성.pptx`: 실제 1회 해석 결과, 핀 단면 모양·배치 설계 제안, 생성모델·대리모델·BO를 붙이는 반복 계획. 핀 개수는 미정이며 현재 최적화 실행은 0회다.
+- 한국어 POC 제안 PPT (11장) (여기 PC에 보관) `outputs/heat_sink_poc_presentation_20261102/방열판_최적설계_POC_제안_완성.pptx`: 실제 1회 해석 결과, 핀 단면 모양·배치 설계 제안, 생성모델·대리모델·BO를 붙이는 반복 계획. 핀 개수는 미정이며 현재 최적화 실행은 0회다.
 
 - 기존 공개 솔버 `chtMultiRegionSimpleFoam` 실행. 물리 솔버 소스 수정 없음.
 - HeatGen 재현, 핀 형상·배치 생성모델, BO 최적화는 아직 실행하지 않았다. 2026-11-09 후속 요청으로 아래 높이맵 AE 학습을 완료했다. 제안의 핀 개수는 미정이다.
@@ -115,7 +115,7 @@ Set-Location C:\26\EDO
 - [출력 형상 갤러리](outputs/heightmap_structured_20261109/pairs/decoded_gallery.png)
 - [형상쌍 정의와 사용법](docs/HEIGHTMAP_STRUCTURED_KO.md)
 - [z 배열](outputs/heightmap_structured_20261109/pairs/z.npy)
-- 대응 형상 배열 (원본 PC 보관) `outputs/heightmap_structured_20261109/pairs/decoder_gated.npy`
+- 대응 형상 배열 (여기 PC에 보관) `outputs/heightmap_structured_20261109/pairs/decoder_gated.npy`
 - [모델·쌍·검사 명세](outputs/heightmap_structured_20261109/pairs/manifest.json)
 
 ## 디코더 형상의 OpenFOAM 연결 확인 (2026-11-09)
