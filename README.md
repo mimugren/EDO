@@ -2,7 +2,7 @@
 
 잠재변수 `z`에서 핀 구조를 만들고, 그 구조를 사람이 해석할 수 있는 특징으로 요약하는 설계 과제다. 핀 개수와 다음 학습 방식은 아직 정하지 않았다.
 
-**[다른 PC에서 프로젝트 열기](docs/SECOND_PC_KO.md)** · [VAE 형상 생성](VAE/prepare_cfd_grid.py) · [형상 특징 계산](VAE/share/code25/feats25.py) · [기존 CFD 결과표](outputs/vae_grid_cfd_20261209/results.csv)
+**[현재 PC에서 다른 PC의 CPU와 RAM으로 계산하기](docs/SECOND_PC_KO.md)** · [VAE 형상 생성](VAE/prepare_cfd_grid.py) · [형상 특징 계산](VAE/share/code25/feats25.py) · [기존 CFD 결과표](outputs/vae_grid_cfd_20261209/results.csv)
 
 ![기존 VAE로 생성한 형상 배열](outputs/vae_grid_cfd_20261209/heightmap_grid.png)
 

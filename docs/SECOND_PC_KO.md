@@ -1,15 +1,35 @@
-# 다른 PC에서 EDO 열기
+# 현재 PC에서 지시하고 다른 PC에서 EDO 계산하기
 
-GitHub에서 파일과 결과표를 바로 읽을 수 있다. 다른 PC에서 코드를 수정하거나 그 PC의 CPU와 RAM을 사용하려면 저장소를 복제하고 프로젝트 폴더를 연다.
+현재 PC에서 Codex로 지시하고 결과를 확인한다. 모델 학습과 OpenFOAM 해석 프로세스는 **다른 PC(연산용 PC)** 에서 실행하며 그 PC의 CPU와 RAM을 사용한다. 두 PC의 RAM이 합쳐지지는 않는다.
 
-## 작업 폴더와 대화 연결
+## 두 PC 연결하기
 
-1. 다른 PC의 PowerShell에서 원하는 상위 폴더로 이동한 뒤 `git clone https://github.com/mimugren/EDO.git`을 실행한다. 이미 복제한 폴더가 있으면 해당 폴더에서 `git pull --ff-only`로 갱신한다.
-2. 다른 PC의 Codex에서 복제한 **EDO 폴더 자체**를 프로젝트로 연다. 기존 PC에서도 같은 저장소의 최상위 폴더를 프로젝트로 사용한다.
-3. 기존 대화를 원격으로 보려면 두 PC에서 같은 계정과 워크스페이스로 로그인한다. 기존 PC의 **Settings → Connections → Control this PC**에서 연결을 허용하고 다른 PC의 **Control other devices**에서 기존 PC를 추가한다. 이때 명령은 기존 PC에서 실행된다. 기존 PC는 켜져 있고 온라인이어야 한다.
-4. 실행 위치도 바꾸려면 두 PC를 연결하고, 기존 대화 하단의 실행 위치에서 목적지를 선택한 후 **Hand off**를 누른다. 다른 PC에서 원격 대화를 연 경우 목적지는 **This computer**다. 실행 중인 응답은 먼저 끝낸다. 기기나 계정에 따라 메뉴 제공 여부가 다르다. [OpenAI 기기 연결과 대화 인계 안내](https://learn.chatgpt.com/docs/remote-connections)
+두 PC의 데스크톱 앱에서 같은 계정과 워크스페이스로 로그인한다. 연산용 PC는 절전 상태로 들어가지 않도록 하고 앱과 인터넷 연결을 유지한다.
 
-GitHub에는 커밋한 파일이 저장된다. Codex 대화 기록은 기기 연결을 통해 연다. 연결 메뉴가 보이지 않으면 복제한 폴더에서 새 대화를 열고 이 문서와 [README](../README.md)를 읽어 작업 맥락을 확인할 수 있다.
+1. **연산용 PC**의 PowerShell에서 `git clone https://github.com/mimugren/EDO.git`을 실행하고 Codex에서 복제한 `EDO` 폴더를 프로젝트로 연다. 이미 복제했다면 해당 폴더에서 `git pull --ff-only`로 갱신한다.
+2. **연산용 PC**에서 **Settings → Connections → Control this PC**를 열고 연결을 허용한다.
+3. **현재 PC**에서 **Settings → Connections → Control other devices**를 열고 연산용 PC를 추가한다. 앱의 기기 인증 절차를 완료한다.
+4. **현재 PC**에서 아래 두 방법 중 용도에 맞게 실행 위치를 정한다. 기기 연결만으로 기존 대화의 실행 위치가 바뀌지는 않는다.
+
+| 목적 | 현재 PC에서 할 일 |
+| --- | --- |
+| 설계 대화는 현재 PC에 두고 계산 작업만 보내기 | 연결된 **연산용 PC의 EDO 프로젝트**에서 계산용 대화를 열어 작업을 지시한다. |
+| 기존 대화의 맥락과 Git 상태까지 이어서 작업하기 | 두 기기에서 같은 Git 저장소의 최상위 폴더를 프로젝트로 등록한다. 응답이 끝난 뒤 기존 대화 하단에서 **실행 위치 → 연산용 PC 이름 → Hand off**를 선택한다. 여기서 `This computer`는 현재 PC를 가리킨다. |
+
+기기와 계정에 따라 연결 메뉴가 다를 수 있다. [OpenAI 원격 연결 및 대화 인계 안내](https://learn.chatgpt.com/docs/remote-connections)
+
+## 계산을 시작하기 전에 확인할 것
+
+현재 PC에서 연산용 PC를 선택한 대화에 아래 명령을 실행하도록 요청한다. 출력된 컴퓨터 이름이 **연산용 PC의 이름**과 일치하는지 확인한다. GitHub 복제만으로는 실행 위치가 바뀌지 않는다.
+
+```powershell
+hostname
+Get-Location
+Get-CimInstance Win32_OperatingSystem |
+    Select-Object @{Name='FreeRAM_GiB'; Expression={[math]::Round($_.FreePhysicalMemory / 1MB, 1)}}
+```
+
+대화 인계로 별도 작업 폴더가 생길 수 있다. 아래 실행 환경은 **연산용 PC에서 실제 명령이 실행되는 폴더**에 준비한다. 계산 결과는 해당 PC에 저장되며, 현재 PC에서 원격 대화로 확인할 수 있다.
 
 ## 현재 설계와 이전 실험
 
@@ -22,9 +42,9 @@ GitHub에는 커밋한 파일이 저장된다. Codex 대화 기록은 기기 연
 | 생성 형상과 CFD 결과 | [잠재변수와 높이맵](../outputs/vae_grid_cfd_20261209/grid.npz) · [결과표](../outputs/vae_grid_cfd_20261209/results.csv) · [외부 기준 형상과의 비교](../outputs/vae_external_comparison64_20261209/results.csv) |
 | 서버용 방열판 비교와 수치 검증 한계 | [실험 기록](GPU_SERVER_COOLER_BENCHMARK_KO.md) |
 
-## Windows에서 실행 환경 준비
+## 연산용 Windows PC에서 실행 환경 준비
 
-열람에는 설치가 필요 없다. 아래 명령은 필요한 환경만 골라 저장소 루트에서 실행한다. 기존 환경의 Python 버전은 3.14.0이다. 새 PC에서는 CPU용 환경을 사용한다.
+열람에는 설치가 필요 없다. 아래 명령은 필요한 환경만 골라 연산용 PC의 저장소 루트에서 실행한다. 기존 환경의 Python 버전은 3.14.0이다. 이 프로젝트는 CPU용 환경을 사용한다.
 
 ```powershell
 # 형상 모델과 CPU용 PyTorch
