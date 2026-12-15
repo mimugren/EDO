@@ -1,0 +1,83 @@
+{
+  "status": "completed",
+  "representation": "single_channel_2d_heightmap",
+  "device": "cpu",
+  "torch_version": "2.9.1+cpu",
+  "cuda_build": null,
+  "resolution": 64,
+  "latent_dim": 128,
+  "value_compression_ratio": 32.0,
+  "parameters": 547281,
+  "best_epoch": 99,
+  "epochs_run": 100,
+  "test_samples": 1200,
+  "split_sizes": {
+    "train": 9600,
+    "validation": 1200,
+    "test": 1200
+  },
+  "raw_test": {
+    "mae": 0.02049129083752632,
+    "rmse": 0.06472934037446976,
+    "height_error_p95": 0.1222277283668518,
+    "mean_occupied_iou_at_gate": 0.8287481557999441
+  },
+  "gated_test_against_gated_input": {
+    "mae": 0.02010919898748398,
+    "rmse": 0.06510011106729507,
+    "height_error_p95": 0.12343508005142212,
+    "mean_occupied_iou_at_gate": 0.8287481557999441
+  },
+  "gate_threshold": 0.05,
+  "per_family_raw": {
+    "straight_angular": {
+      "mae": 0.026743261143565178,
+      "rmse": 0.08482759445905685,
+      "height_error_p95": 0.1756296455860138,
+      "mean_occupied_iou_at_gate": 0.7396737592833033
+    },
+    "curved_ribbons": {
+      "mae": 0.022721972316503525,
+      "rmse": 0.07771697640419006,
+      "height_error_p95": 0.15892955660820007,
+      "mean_occupied_iou_at_gate": 0.7456732355795529
+    },
+    "branching_ridges": {
+      "mae": 0.02140245959162712,
+      "rmse": 0.0732695460319519,
+      "height_error_p95": 0.1630631685256958,
+      "mean_occupied_iou_at_gate": 0.7039468242662842
+    },
+    "stepped_platforms": {
+      "mae": 0.016766004264354706,
+      "rmse": 0.039457738399505615,
+      "height_error_p95": 0.0959574431180954,
+      "mean_occupied_iou_at_gate": 0.9472496231440563
+    },
+    "smooth_relief": {
+      "mae": 0.008430973626673222,
+      "rmse": 0.018302476033568382,
+      "height_error_p95": 0.038778841495513916,
+      "mean_occupied_iou_at_gate": 0.9497393232224468
+    },
+    "mixed": {
+      "mae": 0.026883073151111603,
+      "rmse": 0.06814213842153549,
+      "height_error_p95": 0.14593422412872314,
+      "mean_occupied_iou_at_gate": 0.8862061693040216
+    }
+  },
+  "per_sample_mae_quantiles": {
+    "0": 0.0008791186264716089,
+    "0.5": 0.018027212470769882,
+    "0.9": 0.03914736211299896,
+    "0.95": 0.047192566096782684,
+    "1": 0.07167431712150574
+  },
+  "train_mean_baseline_test_mae": 0.13359108567237854,
+  "zero_baseline_test_mae": 0.0996260941028595,
+  "dataset_sha256": "5f3793d035615693d7ab62605a725c63a35215acee4052a58c0210e685950f2c",
+  "best_checkpoint": "C:\\26\\EDO\\runs\\heightmap_ae_20261109\\best.pt",
+  "scope": "AE reconstruction on held-out samples from the same synthetic procedural families; no CFD, GP, BO, or latent sampling experiments.",
+  "total_elapsed_seconds": 211.4327851999551
+}

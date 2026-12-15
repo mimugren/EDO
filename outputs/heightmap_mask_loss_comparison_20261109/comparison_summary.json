@@ -1,0 +1,67 @@
+{
+  "test_samples": 1200,
+  "comparison": "Same initial AE, architecture, seed, data splits and training budget; mask loss added. Each model selected by its own validation objective. Single seed exploratory result.",
+  "height_metrics": {
+    "without_mask_loss": {
+      "mae": 0.018702661618590355,
+      "rmse": 0.06821705400943756,
+      "height_error_p95": 0.10650908946990967,
+      "mean_occupied_iou_at_gate": 0.8522692207784611,
+      "gradient_mae": 0.019228887744247913,
+      "target_edge_gradient_mae": 0.18306250471815705
+    },
+    "with_mask_loss": {
+      "mae": 0.018651293590664864,
+      "rmse": 0.06818987429141998,
+      "height_error_p95": 0.10731765627861023,
+      "mean_occupied_iou_at_gate": 0.8581401541439194,
+      "gradient_mae": 0.019125530496239662,
+      "target_edge_gradient_mae": 0.18220440362056012
+    }
+  },
+  "mask_metrics": {
+    "without_mask_loss": {
+      "iou": 0.8522692207784611,
+      "dice": 0.9168001528740968,
+      "precision": 0.9041818554785349,
+      "recall": 0.932670060388978,
+      "missing_fraction": 0.06732993961102197,
+      "extra_fraction_of_prediction": 0.09581814452146499,
+      "boundary_f1_1px": 0.9467527235723878,
+      "components": 1.4608333333333334,
+      "holes": 0.41333333333333333,
+      "component_count_match": 0.8341666666666666,
+      "hole_count_match": 0.6391666666666667,
+      "both_counts_match": 0.5633333333333334,
+      "absolute_component_count_error": 0.21666666666666667,
+      "absolute_hole_count_error": 0.805
+    },
+    "with_mask_loss": {
+      "iou": 0.8581401541439194,
+      "dice": 0.9203465318980545,
+      "precision": 0.9159636203241386,
+      "recall": 0.9269274712705547,
+      "missing_fraction": 0.07307252872944532,
+      "extra_fraction_of_prediction": 0.08403637967586142,
+      "boundary_f1_1px": 0.9530009164894137,
+      "components": 1.4891666666666667,
+      "holes": 0.3908333333333333,
+      "component_count_match": 0.8133333333333334,
+      "hole_count_match": 0.6308333333333334,
+      "both_counts_match": 0.555,
+      "absolute_component_count_error": 0.22833333333333333,
+      "absolute_hole_count_error": 0.8108333333333333
+    }
+  },
+  "validation": {
+    "tests_passed": 11,
+    "checkpoint_reload_max_abs_difference": 3.4421682357788086e-06,
+    "reload_tolerance": 1e-05,
+    "gate_exact_match": true,
+    "latent_shape": [
+      12000,
+      128
+    ],
+    "config_identical_except_mask_loss": true
+  }
+}

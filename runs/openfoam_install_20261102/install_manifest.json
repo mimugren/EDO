@@ -1,0 +1,42 @@
+{
+  "record_kind": "audit_of_existing_installation",
+  "record_date_local": "2026-11-02",
+  "timezone": "Asia/Seoul",
+  "project_root": "C:\\26\\EDO",
+  "installation_root": "C:\\26\\EDO\\.tools\\OpenFOAM-v2606",
+  "official_source": "https://dl.openfoam.com/source/latest/OpenFOAM-v2606-windows-mingw.exe",
+  "download_source": "https://netix.dl.sourceforge.net/project/openfoam/v2606/OpenFOAM-v2606-windows-mingw.exe",
+  "installer": {
+    "path": "C:\\26\\EDO\\.tools\\downloads\\OpenFOAM-v2606-windows-mingw.exe",
+    "bytes": 203083004,
+    "sha256": "020321D58B42E1D2AD0B616CDDE17F92503608EDD902388FB8C73E94E9CB1E25",
+    "original_hash_record": "C:\\26\\EDO\\.tools\\downloads\\installer_sha256.json",
+    "hash_basis": "Pinned hash of the official download, not a separately published vendor signature",
+    "installer_type": "NSIS",
+    "reproduction_command": "scripts/install_openfoam.ps1",
+    "reproduction_script_executed_during_this_audit": false
+  },
+  "serial_library": {
+    "directory": "C:\\26\\EDO\\.tools\\OpenFOAM-v2606\\msys64\\home\\ofuser\\OpenFOAM\\OpenFOAM-v2606\\platforms\\win64MingwDPInt32Opt\\bin",
+    "active": "libPstream.dll",
+    "packaged_dummy": "libPstream.dll-dummy",
+    "preserved_mpi_original": "libPstream.dll-msmpi",
+    "active_and_dummy_sha256": "5E9E24016DF0CA1DE1A2B8B78979E088CDA46406A2F084A0777C59778614605D",
+    "mpi_original_sha256": "310E14BEBB7A902976F49F794CEC12F79479B1039FEE2213A3F0B608FEF78811",
+    "reason": "Use the supplied serial backend without installing system MS-MPI"
+  },
+  "binary_reported_version": "OpenFOAM-v2606 (2606)",
+  "binary_reported_build": "34e226dfe3-20211220",
+  "binary_reported_architecture": "LSB;label=32;scalar=64",
+  "successful_help_call": {
+    "log": "solver_help.log",
+    "execution_record": "solver_help.log.json",
+    "started_utc": "2026-11-02T09:44:00.958948+00:00",
+    "finished_utc": "2026-11-02T09:44:01.011161+00:00",
+    "exit_code": 0
+  },
+  "parallel": false,
+  "solver_source_modified": false,
+  "global_environment_modified": false,
+  "wsl_or_drivers_modified": false
+}

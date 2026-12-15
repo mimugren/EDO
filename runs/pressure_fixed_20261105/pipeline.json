@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "started_utc": "2026-11-05T07:28:32.458658+00:00",
+  "case": "C:\\26\\EDO\\runs\\pressure_fixed_20261105",
+  "output": "C:\\26\\EDO\\outputs\\pressure_fixed_20261105",
+  "config": {
+    "schema_version": 1,
+    "refine": 1,
+    "iterations": 2000,
+    "step_timeout_seconds": 3600,
+    "require_pressure_target": true
+  },
+  "python": "C:\\26\\EDO\\.venv\\Scripts\\python.exe",
+  "python_version": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "execution_mode": "CPU serial",
+  "stages": [
+    {
+      "name": "preflight",
+      "status": "completed",
+      "started_utc": "2026-11-05T07:28:32.460365+00:00",
+      "finished_utc": "2026-11-05T07:28:33.698144+00:00",
+      "elapsed_seconds": 1.2367457000073045
+    },
+    {
+      "name": "generate_inputs",
+      "status": "completed",
+      "started_utc": "2026-11-05T07:28:33.698945+00:00",
+      "finished_utc": "2026-11-05T07:28:33.757232+00:00",
+      "elapsed_seconds": 0.05765179998707026
+    },
+    {
+      "name": "blockMesh",
+      "status": "completed",
+      "started_utc": "2026-11-05T07:28:33.757889+00:00",
+      "finished_utc": "2026-11-05T07:28:34.010059+00:00",
+      "elapsed_seconds": 0.2514863000251353
+    },
+    {
+      "name": "splitMeshRegions",
+      "status": "completed",
+      "started_utc": "2026-11-05T07:28:34.011073+00:00",
+      "finished_utc": "2026-11-05T07:28:34.387787+00:00",
+      "elapsed_seconds": 0.37605389999225736
+    },
+    {
+      "name": "checkMesh_fluid",
+      "status": "completed",
+      "started_utc": "2026-11-05T07:28:34.389868+00:00",
+      "finished_utc": "2026-11-05T07:28:34.600210+00:00",
+      "elapsed_seconds": 0.20924139994895086
+    },
+    {
+      "name": "checkMesh_solid",
+      "status": "completed",
+      "started_utc": "2026-11-05T07:28:34.600999+00:00",
+      "finished_utc": "2026-11-05T07:28:34.691918+00:00",
+      "elapsed_seconds": 0.09022439998807386
+    },
+    {
+      "name": "solve",
+      "status": "completed",
+      "started_utc": "2026-11-05T07:28:34.693094+00:00",
+      "finished_utc": "2026-11-05T07:29:37.053861+00:00",
+      "elapsed_seconds": 62.36003530002199
+    },
+    {
+      "name": "cell_centres_fluid",
+      "status": "completed",
+      "started_utc": "2026-11-05T07:29:37.054973+00:00",
+      "finished_utc": "2026-11-05T07:29:37.375663+00:00",
+      "elapsed_seconds": 0.3200014000176452
+    },
+    {
+      "name": "cell_centres_solid",
+      "status": "completed",
+      "started_utc": "2026-11-05T07:29:37.376648+00:00",
+      "finished_utc": "2026-11-05T07:29:37.515656+00:00",
+      "elapsed_seconds": 0.13833330001216382
+    },
+    {
+      "name": "summarize_and_validate",
+      "status": "completed",
+      "started_utc": "2026-11-05T07:29:37.516792+00:00",
+      "finished_utc": "2026-11-05T07:29:38.564666+00:00",
+      "elapsed_seconds": 1.0471644999925047
+    }
+  ],
+  "mesh_only": false,
+  "packages": {
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.68.0",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.10.7",
+    "numpy": "2.3.4",
+    "packaging": "26.3",
+    "pillow": "13.0.0",
+    "pip": "25.2",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "4.0.0",
+    "tzdata": "2026.6"
+  },
+  "runtime_hashes": {
+    "blockMesh.exe": "fc440680bd289e37b2934b0d04c16fe13201166ccef05e239f8cd73ae856ec9d",
+    "splitMeshRegions.exe": "d68691bb7b1c0a7ec853186a89b8ea8f7d58a7e427c2ded2c73f69a300aca11f",
+    "checkMesh.exe": "fffeee89f32abbb6c5f81207004003d0fdb95485e501bccf3d2c19dff691b30e",
+    "chtMultiRegionSimpleFoam.exe": "f02404ef99ba4619a146abab17b3d0723be362cd2f8a462c56c539929ccbec5a",
+    "postProcess.exe": "de81d5b554b6bec776dfe36ecd5da936bbce970805fd0feade374ade5938dfc9",
+    "libPstream.dll": "5e9e24016df0ca1de1a2b8b78979e088cda46406a2f084a0777c59778614605d"
+  },
+  "warnings": [],
+  "summary": "C:\\26\\EDO\\outputs\\pressure_fixed_20261105\\summary.json",
+  "finished_utc": "2026-11-05T07:29:38.565851+00:00"
+}

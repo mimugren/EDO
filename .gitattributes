@@ -1,0 +1,7 @@
+* text=auto
+*.npy binary
+*.npz binary
+*.pt binary
+*.png binary
+outputs/** -text
+runs/** -text

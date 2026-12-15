@@ -1,0 +1,32 @@
+{
+  "source_case": "C:\\26\\EDO\\runs\\gpu_blackwell_25c_600w_g12c17_20261213",
+  "solver": "chtMultiRegionFoam",
+  "cycles": 25,
+  "dt_s": 0.1,
+  "period_s": 20,
+  "power_times_s": [
+    0,
+    9,
+    10,
+    19,
+    20
+  ],
+  "power_levels_W": [
+    600,
+    600,
+    300,
+    300,
+    600
+  ],
+  "inlet_temperature_K": 298.15,
+  "inlet_CFM": 43,
+  "flow_model": "Fixed velocity and mass-flux fields from the 600 W steady solution",
+  "power_profile_source": "Assumed trapezoidal workload; no measured GPU telemetry",
+  "last_cycle_max_C": 748.601126472,
+  "last_cycle_min_C": 717.487442155,
+  "last_cycle_swing_K": 31.11368431699998,
+  "last_two_cycles_max_pointwise_difference_K": 2.6863527117000103,
+  "last_cycle_advective_heat_difference_fraction": 0.10645375394982451,
+  "periodic_criteria_met": false,
+  "accepted_as_gpu_thermal_prediction": false
+}

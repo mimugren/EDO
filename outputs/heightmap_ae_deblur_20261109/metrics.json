@@ -1,0 +1,169 @@
+{
+  "status": "completed",
+  "device": "cpu",
+  "torch_version": "2.9.1+cpu",
+  "cuda_build": null,
+  "best_epoch": 44,
+  "epochs_run": 60,
+  "test_samples": 1200,
+  "latent_dim": 128,
+  "parameters": 548602,
+  "gate": 0.05,
+  "metrics": {
+    "previous_ae": {
+      "mae": 0.02049129083752632,
+      "rmse": 0.06472934037446976,
+      "height_error_p95": 0.1222277283668518,
+      "mean_occupied_iou_at_gate": 0.8287481557999441,
+      "gradient_mae": 0.020944423973560333,
+      "target_edge_gradient_mae": 0.1887532741815424
+    },
+    "fine_tuned_ae_before_deblur": {
+      "mae": 0.023384522646665573,
+      "rmse": 0.06778590381145477,
+      "height_error_p95": 0.1287306249141693,
+      "mean_occupied_iou_at_gate": 0.7787925338045435,
+      "gradient_mae": 0.02182038128376007,
+      "target_edge_gradient_mae": 0.19308791638284575
+    },
+    "after_deblur": {
+      "mae": 0.018702661618590355,
+      "rmse": 0.06821705400943756,
+      "height_error_p95": 0.10650908946990967,
+      "mean_occupied_iou_at_gate": 0.8522692207784611,
+      "gradient_mae": 0.019228887744247913,
+      "target_edge_gradient_mae": 0.18306250471815705
+    },
+    "gated_final_vs_gated_input": {
+      "mae": 0.01863168179988861,
+      "rmse": 0.06833522021770477,
+      "height_error_p95": 0.10690706968307495,
+      "mean_occupied_iou_at_gate": 0.8522692207784611,
+      "gradient_mae": 0.019252825528383255,
+      "target_edge_gradient_mae": 0.17540197696620624
+    }
+  },
+  "per_family": {
+    "straight_angular": {
+      "previous_ae": {
+        "mae": 0.026743261143565178,
+        "rmse": 0.08482759445905685,
+        "height_error_p95": 0.1756296455860138,
+        "mean_occupied_iou_at_gate": 0.7396737592833033,
+        "gradient_mae": 0.02902294136583805,
+        "target_edge_gradient_mae": 0.31415067201979513
+      },
+      "after_deblur": {
+        "mae": 0.024435486644506454,
+        "rmse": 0.09026776999235153,
+        "height_error_p95": 0.15627360343933105,
+        "mean_occupied_iou_at_gate": 0.7719353026071479,
+        "gradient_mae": 0.026558542624115944,
+        "target_edge_gradient_mae": 0.3007448531369243
+      }
+    },
+    "curved_ribbons": {
+      "previous_ae": {
+        "mae": 0.022721972316503525,
+        "rmse": 0.07771697640419006,
+        "height_error_p95": 0.15892955660820007,
+        "mean_occupied_iou_at_gate": 0.7456732355795529,
+        "gradient_mae": 0.02596774883568287,
+        "target_edge_gradient_mae": 0.31127640357234204
+      },
+      "after_deblur": {
+        "mae": 0.019868504256010056,
+        "rmse": 0.08266817033290863,
+        "height_error_p95": 0.12024625390768051,
+        "mean_occupied_iou_at_gate": 0.7979862408867615,
+        "gradient_mae": 0.02275434136390686,
+        "target_edge_gradient_mae": 0.29000845038650636
+      }
+    },
+    "branching_ridges": {
+      "previous_ae": {
+        "mae": 0.02140245959162712,
+        "rmse": 0.0732695460319519,
+        "height_error_p95": 0.1630631685256958,
+        "mean_occupied_iou_at_gate": 0.7039468242662842,
+        "gradient_mae": 0.022893344052135944,
+        "target_edge_gradient_mae": 0.30025703887352256
+      },
+      "after_deblur": {
+        "mae": 0.0192885622382164,
+        "rmse": 0.07697398960590363,
+        "height_error_p95": 0.1341111660003662,
+        "mean_occupied_iou_at_gate": 0.7490165824165627,
+        "gradient_mae": 0.02089584991335869,
+        "target_edge_gradient_mae": 0.2869199009371564
+      }
+    },
+    "stepped_platforms": {
+      "previous_ae": {
+        "mae": 0.016766004264354706,
+        "rmse": 0.039457738399505615,
+        "height_error_p95": 0.0959574431180954,
+        "mean_occupied_iou_at_gate": 0.9472496231440563,
+        "gradient_mae": 0.017641238868236542,
+        "target_edge_gradient_mae": 0.14032503850637165
+      },
+      "after_deblur": {
+        "mae": 0.015818003565073013,
+        "rmse": 0.03930897265672684,
+        "height_error_p95": 0.09388972073793411,
+        "mean_occupied_iou_at_gate": 0.9529571811863551,
+        "gradient_mae": 0.016816609539091587,
+        "target_edge_gradient_mae": 0.13697177063337146
+      }
+    },
+    "smooth_relief": {
+      "previous_ae": {
+        "mae": 0.008430973626673222,
+        "rmse": 0.018302476033568382,
+        "height_error_p95": 0.038778841495513916,
+        "mean_occupied_iou_at_gate": 0.9497393232224468,
+        "gradient_mae": 0.005702921189367771,
+        "target_edge_gradient_mae": 0.02786710859689344
+      },
+      "after_deblur": {
+        "mae": 0.007181843742728233,
+        "rmse": 0.018096813932061195,
+        "height_error_p95": 0.033871881663799286,
+        "mean_occupied_iou_at_gate": 0.951825339987831,
+        "gradient_mae": 0.0050441857893019915,
+        "target_edge_gradient_mae": 0.03186893148243114
+      }
+    },
+    "mixed": {
+      "previous_ae": {
+        "mae": 0.026883073151111603,
+        "rmse": 0.06814213842153549,
+        "height_error_p95": 0.14593422412872314,
+        "mean_occupied_iou_at_gate": 0.8862061693040216,
+        "gradient_mae": 0.02443835139274597,
+        "target_edge_gradient_mae": 0.16051849889784803
+      },
+      "after_deblur": {
+        "mae": 0.025623567402362823,
+        "rmse": 0.07170365005731583,
+        "height_error_p95": 0.14478111267089844,
+        "mean_occupied_iou_at_gate": 0.8898946775861084,
+        "gradient_mae": 0.023303791880607605,
+        "target_edge_gradient_mae": 0.16195280523184402
+      }
+    }
+  },
+  "displayed_test_positions": [
+    574,
+    951,
+    232,
+    1094,
+    79,
+    1154,
+    503
+  ],
+  "dataset_sha256": "5f3793d035615693d7ab62605a725c63a35215acee4052a58c0210e685950f2c",
+  "total_elapsed_seconds": 405.12937209999654,
+  "method": "Learned residual deblurring CNN, warmup then joint AE fine-tuning; no assumed blur kernel; final-output L1 + MSE + gradient supervision",
+  "comparison_limit": "Additional training and a changed loss also contribute; this comparison does not isolate the benefit of adding a deblurring head."
+}

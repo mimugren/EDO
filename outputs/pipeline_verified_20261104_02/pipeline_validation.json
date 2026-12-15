@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-04",
+  "full_pipeline_run": "runs/pipeline_verified_20261104_02",
+  "status": "completed_with_warnings",
+  "basic_checks_passed": 19,
+  "basic_checks_total": 19,
+  "unit_tests_passed": 10,
+  "mesh_only_run": "runs/pipeline_mesh_check_20261104",
+  "strict_rejection_fixture": "runs/pipeline_strict_check_20261104",
+  "strict_fixture_is_new_simulation": false,
+  "existing_run_rejected": true,
+  "original_input_files_compared": 21,
+  "original_input_hash_mismatches": 0,
+  "comparison": {
+    "base_mean_C": {
+      "original": 57.1057276546,
+      "rerun": 57.1057276546,
+      "difference": 0.0
+    },
+    "base_max_C": {
+      "original": 57.7899543579,
+      "rerun": 57.7899543579,
+      "difference": 0.0
+    },
+    "pressure_drop_Pa": {
+      "original": 0.5001561999961268,
+      "rerun": 0.5001561999961268,
+      "difference": 0.0
+    },
+    "relative_mass_imbalance": {
+      "original": 5.7024665203286615e-12,
+      "rerun": 5.7024665203286615e-12,
+      "difference": 0.0
+    },
+    "relative_advective_energy_difference": {
+      "original": 0.001217552227500048,
+      "rerun": 0.001217552227500048,
+      "difference": 0.0
+    }
+  },
+  "initial_failed_preflight": "runs/pipeline_verified_20261104",
+  "initial_failure": "Windows PowerShell could not resolve Get-FileHash under inherited environment; pipeline now prefers available pwsh.",
+  "scope": "Fixed baseline pipeline verified; no mesh independence or experimental validation."
+}

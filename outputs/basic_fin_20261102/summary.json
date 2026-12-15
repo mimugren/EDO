@@ -1,0 +1,57 @@
+{
+  "case": "C:\\26\\EDO\\runs\\basic_fin_20261102",
+  "latest_iteration": 2000.0,
+  "solver": "chtMultiRegionSimpleFoam",
+  "base_mean_K": 330.2557276546,
+  "base_mean_C": 57.1057276546,
+  "base_max_K": 330.9399543579,
+  "base_max_C": 57.7899543579,
+  "pressure_drop_Pa": 0.5001561999961268,
+  "inlet_mass_flow_kg_s": -0.0004734868447932,
+  "outlet_mass_flow_kg_s": 0.0004734868447959,
+  "relative_mass_imbalance": 5.7024665203286615e-12,
+  "outlet_mass_weighted_temperature_K": 300.6687100131,
+  "heat_input_W": 1.2,
+  "net_advective_enthalpy_W": 1.198538937327,
+  "relative_advective_energy_difference": 0.001217552227500048,
+  "energy_check_scope": "Advective sensible-enthalpy outflow minus inflow, compared with prescribed wall heat. Does not include port diffusive heat or kinetic energy.",
+  "last_200_iterations": {
+    "base_mean_span_K": 0.0,
+    "pressure_drop_span_Pa": 0.0
+  },
+  "solver_elapsed_seconds": 246.15114780000295,
+  "cells": {
+    "fluid": 23600,
+    "solid": 2800,
+    "total": 26400
+  },
+  "verification_scope": "One geometry on one coarse 1 mm mesh; first-order upwind convection; no mesh independence, experimental validation, generator training, or BO.",
+  "pressure_linear_solver": {
+    "last_final_residual": 2.22724680026e-09,
+    "configured_absolute_tolerance": 1e-09,
+    "configured_relative_tolerance": 0.01,
+    "last_inner_iterations": 100,
+    "note": "The final linear solve reaches its 100-iteration cap above the configured absolute tolerance. Basic output stability and conservation checks pass; not all linear-solver targets were met."
+  },
+  "fluid_internal_temperature_min_K": 298.149713037,
+  "fluid_internal_temperature_max_K": 326.90874986,
+  "solid_internal_temperature_min_K": 329.305639816,
+  "solid_internal_temperature_max_K": 330.937515334,
+  "checks": {
+    "solver_exit_zero": true,
+    "solver_reached_end": true,
+    "configured_iterations_finished": true,
+    "finite_history": true,
+    "pressure_drop_positive": true,
+    "base_warmer_than_inlet": true,
+    "mass_imbalance_below_0_01_percent": true,
+    "advective_energy_difference_below_2_percent": true,
+    "base_temperature_stable_within_0_01_K": true,
+    "pressure_stable_within_0_001_Pa": true,
+    "fluid_mesh_OK": true,
+    "fluid_temperature_finite": true,
+    "solid_mesh_OK": true,
+    "solid_temperature_finite": true
+  },
+  "basic_validation_passed": true
+}

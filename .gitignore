@@ -1,0 +1,26 @@
+# Installed locally on each machine
+.tools/
+.archive/
+.venv/
+.venv-ae/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.pem
+*.key
+
+# Large generated data and solver workspaces. Selected reference files are tracked.
+data/
+/runs/
+/outputs/
+/VAE/share/data25/
+/VAE/share/results25/
+
+# Presentation builds and local reference documents
+/.chart-data-*/
+/.ppt_build/
+/.proposal*/
+/*.pdf
+/*.pptx

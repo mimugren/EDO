@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "refine": 1,
+  "iterations": 2000,
+  "step_timeout_seconds": 3600,
+  "require_pressure_target": true
+}

@@ -1,0 +1,922 @@
+[
+  {
+    "pair_index": 1081,
+    "pipeline_error": null,
+    "checks": {
+      "solver_exit_zero": true,
+      "solver_reached_end": true,
+      "configured_iterations_finished": true,
+      "finite_history": true,
+      "history_reaches_latest_field": true,
+      "complete_200_iteration_window": true,
+      "inlet_outlet_flow_directions": true,
+      "pressure_drop_positive": true,
+      "base_warmer_than_inlet": true,
+      "mass_imbalance_below_0_01_percent": true,
+      "advective_energy_difference_below_2_percent": true,
+      "base_temperature_stable_within_0_01_K": true,
+      "pressure_stable_within_0_001_Pa": true,
+      "fluid_mesh_OK": true,
+      "fluid_temperature_finite": true,
+      "solid_mesh_OK": true,
+      "solid_temperature_finite": true,
+      "fluid_U_finite": true,
+      "fluid_p_finite": true,
+      "final_pressure_linear_target_met": true,
+      "all_pressure_linear_targets_met": true,
+      "exactly_1000_iterations": true,
+      "solved_geometry_matches": true,
+      "base_max_stable_within_0_01_K": true
+    },
+    "failed_checks": [],
+    "warnings": [
+      "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+      "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+    ],
+    "pressure": {
+      "solver": "PCG",
+      "last_initial_residual": 1.14581613073e-08,
+      "last_final_residual": 9.79611491167e-10,
+      "configured_absolute_tolerance": 1e-09,
+      "configured_relative_tolerance": 0.01,
+      "configured_max_iterations": 1000,
+      "last_inner_iterations": 3,
+      "last_target_met": true,
+      "last_absolute_target_met": true,
+      "last_hit_iteration_cap": false,
+      "solves_missing_target": 0,
+      "solves_total": 1000,
+      "all_targets_met": true,
+      "max_observed_inner_iterations": 131,
+      "solves_hitting_iteration_cap": 0,
+      "last_200_solves_max_final_residual": 9.99698820626e-10,
+      "scope": "Inner pressure linear solves; does not establish overall nonlinear convergence."
+    },
+    "last_outer_step_linear_solves": [
+      {
+        "field": "Ux",
+        "initial": 7.67631755218e-12,
+        "final": 7.67631755218e-12,
+        "inner_iterations": 0
+      },
+      {
+        "field": "Uy",
+        "initial": 1.89523212539e-10,
+        "final": 4.91483104739e-12,
+        "inner_iterations": 1
+      },
+      {
+        "field": "Uz",
+        "initial": 4.1994594049e-11,
+        "final": 4.1994594049e-11,
+        "inner_iterations": 0
+      },
+      {
+        "field": "h",
+        "initial": 9.32270285312e-11,
+        "final": 9.32270285312e-11,
+        "inner_iterations": 0
+      },
+      {
+        "field": "p_rgh",
+        "initial": 1.14581613073e-08,
+        "final": 9.79611491167e-10,
+        "inner_iterations": 3
+      },
+      {
+        "field": "h",
+        "initial": 9.87796333851e-11,
+        "final": 9.87796333851e-11,
+        "inner_iterations": 0
+      }
+    ]
+  },
+  {
+    "pair_index": 922,
+    "pipeline_error": null,
+    "checks": {
+      "solver_exit_zero": true,
+      "solver_reached_end": true,
+      "configured_iterations_finished": true,
+      "finite_history": true,
+      "history_reaches_latest_field": true,
+      "complete_200_iteration_window": true,
+      "inlet_outlet_flow_directions": true,
+      "pressure_drop_positive": true,
+      "base_warmer_than_inlet": true,
+      "mass_imbalance_below_0_01_percent": true,
+      "advective_energy_difference_below_2_percent": true,
+      "base_temperature_stable_within_0_01_K": true,
+      "pressure_stable_within_0_001_Pa": true,
+      "fluid_mesh_OK": true,
+      "fluid_temperature_finite": true,
+      "solid_mesh_OK": true,
+      "solid_temperature_finite": true,
+      "fluid_U_finite": true,
+      "fluid_p_finite": true,
+      "final_pressure_linear_target_met": true,
+      "all_pressure_linear_targets_met": true,
+      "exactly_1000_iterations": true,
+      "solved_geometry_matches": true,
+      "base_max_stable_within_0_01_K": true
+    },
+    "failed_checks": [],
+    "warnings": [
+      "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+      "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+    ],
+    "pressure": {
+      "solver": "PCG",
+      "last_initial_residual": 5.81965369838e-09,
+      "last_final_residual": 9.8041248081e-10,
+      "configured_absolute_tolerance": 1e-09,
+      "configured_relative_tolerance": 0.01,
+      "configured_max_iterations": 1000,
+      "last_inner_iterations": 5,
+      "last_target_met": true,
+      "last_absolute_target_met": true,
+      "last_hit_iteration_cap": false,
+      "solves_missing_target": 0,
+      "solves_total": 1000,
+      "all_targets_met": true,
+      "max_observed_inner_iterations": 130,
+      "solves_hitting_iteration_cap": 0,
+      "last_200_solves_max_final_residual": 9.99603958106e-10,
+      "scope": "Inner pressure linear solves; does not establish overall nonlinear convergence."
+    },
+    "last_outer_step_linear_solves": [
+      {
+        "field": "Ux",
+        "initial": 1.28993243148e-11,
+        "final": 1.28993243148e-11,
+        "inner_iterations": 0
+      },
+      {
+        "field": "Uy",
+        "initial": 1.04515052871e-10,
+        "final": 3.07479902462e-12,
+        "inner_iterations": 1
+      },
+      {
+        "field": "Uz",
+        "initial": 2.81389648528e-11,
+        "final": 2.81389648528e-11,
+        "inner_iterations": 0
+      },
+      {
+        "field": "h",
+        "initial": 9.74142334758e-11,
+        "final": 9.74142334758e-11,
+        "inner_iterations": 0
+      },
+      {
+        "field": "p_rgh",
+        "initial": 5.81965369838e-09,
+        "final": 9.8041248081e-10,
+        "inner_iterations": 5
+      },
+      {
+        "field": "h",
+        "initial": 6.33993522092e-11,
+        "final": 6.33993522092e-11,
+        "inner_iterations": 0
+      }
+    ]
+  },
+  {
+    "pair_index": 2699,
+    "pipeline_error": null,
+    "checks": {
+      "solver_exit_zero": true,
+      "solver_reached_end": true,
+      "configured_iterations_finished": true,
+      "finite_history": true,
+      "history_reaches_latest_field": true,
+      "complete_200_iteration_window": true,
+      "inlet_outlet_flow_directions": true,
+      "pressure_drop_positive": true,
+      "base_warmer_than_inlet": true,
+      "mass_imbalance_below_0_01_percent": true,
+      "advective_energy_difference_below_2_percent": true,
+      "base_temperature_stable_within_0_01_K": true,
+      "pressure_stable_within_0_001_Pa": true,
+      "fluid_mesh_OK": true,
+      "fluid_temperature_finite": true,
+      "solid_mesh_OK": true,
+      "solid_temperature_finite": true,
+      "fluid_U_finite": true,
+      "fluid_p_finite": true,
+      "final_pressure_linear_target_met": true,
+      "all_pressure_linear_targets_met": true,
+      "exactly_1000_iterations": true,
+      "solved_geometry_matches": true,
+      "base_max_stable_within_0_01_K": true
+    },
+    "failed_checks": [],
+    "warnings": [
+      "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+      "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+    ],
+    "pressure": {
+      "solver": "PCG",
+      "last_initial_residual": 9.40816529324e-09,
+      "last_final_residual": 9.89515105298e-10,
+      "configured_absolute_tolerance": 1e-09,
+      "configured_relative_tolerance": 0.01,
+      "configured_max_iterations": 1000,
+      "last_inner_iterations": 3,
+      "last_target_met": true,
+      "last_absolute_target_met": true,
+      "last_hit_iteration_cap": false,
+      "solves_missing_target": 0,
+      "solves_total": 1000,
+      "all_targets_met": true,
+      "max_observed_inner_iterations": 133,
+      "solves_hitting_iteration_cap": 0,
+      "last_200_solves_max_final_residual": 9.99867702631e-10,
+      "scope": "Inner pressure linear solves; does not establish overall nonlinear convergence."
+    },
+    "last_outer_step_linear_solves": [
+      {
+        "field": "Ux",
+        "initial": 1.1087756597e-11,
+        "final": 1.1087756597e-11,
+        "inner_iterations": 0
+      },
+      {
+        "field": "Uy",
+        "initial": 1.25731472781e-10,
+        "final": 3.77218687116e-12,
+        "inner_iterations": 1
+      },
+      {
+        "field": "Uz",
+        "initial": 3.85539562911e-11,
+        "final": 3.85539562911e-11,
+        "inner_iterations": 0
+      },
+      {
+        "field": "h",
+        "initial": 8.74128717022e-11,
+        "final": 8.74128717022e-11,
+        "inner_iterations": 0
+      },
+      {
+        "field": "p_rgh",
+        "initial": 9.40816529324e-09,
+        "final": 9.89515105298e-10,
+        "inner_iterations": 3
+      },
+      {
+        "field": "h",
+        "initial": 6.52487406743e-11,
+        "final": 6.52487406743e-11,
+        "inner_iterations": 0
+      }
+    ]
+  },
+  {
+    "pair_index": 2347,
+    "pipeline_error": null,
+    "checks": {
+      "solver_exit_zero": true,
+      "solver_reached_end": true,
+      "configured_iterations_finished": true,
+      "finite_history": true,
+      "history_reaches_latest_field": true,
+      "complete_200_iteration_window": true,
+      "inlet_outlet_flow_directions": true,
+      "pressure_drop_positive": true,
+      "base_warmer_than_inlet": true,
+      "mass_imbalance_below_0_01_percent": true,
+      "advective_energy_difference_below_2_percent": true,
+      "base_temperature_stable_within_0_01_K": true,
+      "pressure_stable_within_0_001_Pa": true,
+      "fluid_mesh_OK": true,
+      "fluid_temperature_finite": true,
+      "solid_mesh_OK": true,
+      "solid_temperature_finite": true,
+      "fluid_U_finite": true,
+      "fluid_p_finite": true,
+      "final_pressure_linear_target_met": true,
+      "all_pressure_linear_targets_met": true,
+      "exactly_1000_iterations": true,
+      "solved_geometry_matches": true,
+      "base_max_stable_within_0_01_K": true
+    },
+    "failed_checks": [],
+    "warnings": [
+      "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+      "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+    ],
+    "pressure": {
+      "solver": "PCG",
+      "last_initial_residual": 5.12184597776e-09,
+      "last_final_residual": 9.59299553788e-10,
+      "configured_absolute_tolerance": 1e-09,
+      "configured_relative_tolerance": 0.01,
+      "configured_max_iterations": 1000,
+      "last_inner_iterations": 4,
+      "last_target_met": true,
+      "last_absolute_target_met": true,
+      "last_hit_iteration_cap": false,
+      "solves_missing_target": 0,
+      "solves_total": 1000,
+      "all_targets_met": true,
+      "max_observed_inner_iterations": 134,
+      "solves_hitting_iteration_cap": 0,
+      "last_200_solves_max_final_residual": 9.99429454792e-10,
+      "scope": "Inner pressure linear solves; does not establish overall nonlinear convergence."
+    },
+    "last_outer_step_linear_solves": [
+      {
+        "field": "Ux",
+        "initial": 3.50842459476e-11,
+        "final": 3.50842459476e-11,
+        "inner_iterations": 0
+      },
+      {
+        "field": "Uy",
+        "initial": 1.12474032533e-10,
+        "final": 3.6751035065e-12,
+        "inner_iterations": 1
+      },
+      {
+        "field": "Uz",
+        "initial": 4.90502937009e-11,
+        "final": 4.90502937009e-11,
+        "inner_iterations": 0
+      },
+      {
+        "field": "h",
+        "initial": 9.47539294285e-11,
+        "final": 9.47539294285e-11,
+        "inner_iterations": 0
+      },
+      {
+        "field": "p_rgh",
+        "initial": 5.12184597776e-09,
+        "final": 9.59299553788e-10,
+        "inner_iterations": 4
+      },
+      {
+        "field": "h",
+        "initial": 6.13244619821e-11,
+        "final": 6.13244619821e-11,
+        "inner_iterations": 0
+      }
+    ]
+  },
+  {
+    "pair_index": 5105,
+    "pipeline_error": null,
+    "checks": {
+      "solver_exit_zero": true,
+      "solver_reached_end": true,
+      "configured_iterations_finished": true,
+      "finite_history": true,
+      "history_reaches_latest_field": true,
+      "complete_200_iteration_window": true,
+      "inlet_outlet_flow_directions": true,
+      "pressure_drop_positive": true,
+      "base_warmer_than_inlet": true,
+      "mass_imbalance_below_0_01_percent": true,
+      "advective_energy_difference_below_2_percent": true,
+      "base_temperature_stable_within_0_01_K": true,
+      "pressure_stable_within_0_001_Pa": true,
+      "fluid_mesh_OK": true,
+      "fluid_temperature_finite": true,
+      "solid_mesh_OK": true,
+      "solid_temperature_finite": true,
+      "fluid_U_finite": true,
+      "fluid_p_finite": true,
+      "final_pressure_linear_target_met": true,
+      "all_pressure_linear_targets_met": true,
+      "exactly_1000_iterations": true,
+      "solved_geometry_matches": true,
+      "base_max_stable_within_0_01_K": true
+    },
+    "failed_checks": [],
+    "warnings": [
+      "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+      "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+    ],
+    "pressure": {
+      "solver": "PCG",
+      "last_initial_residual": 1.65113954423e-08,
+      "last_final_residual": 9.82163866646e-10,
+      "configured_absolute_tolerance": 1e-09,
+      "configured_relative_tolerance": 0.01,
+      "configured_max_iterations": 1000,
+      "last_inner_iterations": 22,
+      "last_target_met": true,
+      "last_absolute_target_met": true,
+      "last_hit_iteration_cap": false,
+      "solves_missing_target": 0,
+      "solves_total": 1000,
+      "all_targets_met": true,
+      "max_observed_inner_iterations": 133,
+      "solves_hitting_iteration_cap": 0,
+      "last_200_solves_max_final_residual": 1.1273174213e-09,
+      "scope": "Inner pressure linear solves; does not establish overall nonlinear convergence."
+    },
+    "last_outer_step_linear_solves": [
+      {
+        "field": "Ux",
+        "initial": 6.983536226e-10,
+        "final": 1.46740111583e-11,
+        "inner_iterations": 1
+      },
+      {
+        "field": "Uy",
+        "initial": 1.60818103211e-09,
+        "final": 3.55022771344e-11,
+        "inner_iterations": 1
+      },
+      {
+        "field": "Uz",
+        "initial": 8.65132423051e-10,
+        "final": 2.08720096358e-11,
+        "inner_iterations": 1
+      },
+      {
+        "field": "h",
+        "initial": 8.36919666248e-10,
+        "final": 9.37978818376e-11,
+        "inner_iterations": 1
+      },
+      {
+        "field": "p_rgh",
+        "initial": 1.65113954423e-08,
+        "final": 9.82163866646e-10,
+        "inner_iterations": 22
+      },
+      {
+        "field": "h",
+        "initial": 3.36967319364e-09,
+        "final": 9.88769122223e-11,
+        "inner_iterations": 122
+      }
+    ]
+  },
+  {
+    "pair_index": 4296,
+    "pipeline_error": null,
+    "checks": {
+      "solver_exit_zero": true,
+      "solver_reached_end": true,
+      "configured_iterations_finished": true,
+      "finite_history": true,
+      "history_reaches_latest_field": true,
+      "complete_200_iteration_window": true,
+      "inlet_outlet_flow_directions": true,
+      "pressure_drop_positive": true,
+      "base_warmer_than_inlet": true,
+      "mass_imbalance_below_0_01_percent": true,
+      "advective_energy_difference_below_2_percent": true,
+      "base_temperature_stable_within_0_01_K": true,
+      "pressure_stable_within_0_001_Pa": true,
+      "fluid_mesh_OK": true,
+      "fluid_temperature_finite": true,
+      "solid_mesh_OK": true,
+      "solid_temperature_finite": true,
+      "fluid_U_finite": true,
+      "fluid_p_finite": true,
+      "final_pressure_linear_target_met": true,
+      "all_pressure_linear_targets_met": true,
+      "exactly_1000_iterations": true,
+      "solved_geometry_matches": true,
+      "base_max_stable_within_0_01_K": true
+    },
+    "failed_checks": [],
+    "warnings": [
+      "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+      "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+    ],
+    "pressure": {
+      "solver": "PCG",
+      "last_initial_residual": 1.22653047053e-05,
+      "last_final_residual": 1.22403353949e-07,
+      "configured_absolute_tolerance": 1e-09,
+      "configured_relative_tolerance": 0.01,
+      "configured_max_iterations": 1000,
+      "last_inner_iterations": 116,
+      "last_target_met": true,
+      "last_absolute_target_met": false,
+      "last_hit_iteration_cap": false,
+      "solves_missing_target": 0,
+      "solves_total": 1000,
+      "all_targets_met": true,
+      "max_observed_inner_iterations": 150,
+      "solves_hitting_iteration_cap": 0,
+      "last_200_solves_max_final_residual": 7.0613598364e-07,
+      "scope": "Inner pressure linear solves; does not establish overall nonlinear convergence."
+    },
+    "last_outer_step_linear_solves": [
+      {
+        "field": "Ux",
+        "initial": 1.2650798705e-06,
+        "final": 8.61368347994e-10,
+        "inner_iterations": 1
+      },
+      {
+        "field": "Uy",
+        "initial": 3.85803583038e-06,
+        "final": 4.52487218991e-09,
+        "inner_iterations": 1
+      },
+      {
+        "field": "Uz",
+        "initial": 1.600729447e-06,
+        "final": 1.56822666798e-09,
+        "inner_iterations": 1
+      },
+      {
+        "field": "h",
+        "initial": 1.89841933624e-06,
+        "final": 3.49605476999e-09,
+        "inner_iterations": 2
+      },
+      {
+        "field": "p_rgh",
+        "initial": 1.22653047053e-05,
+        "final": 1.22403353949e-07,
+        "inner_iterations": 116
+      },
+      {
+        "field": "h",
+        "initial": 2.62722345875e-06,
+        "final": 2.36715126961e-08,
+        "inner_iterations": 147
+      }
+    ]
+  },
+  {
+    "pair_index": 7820,
+    "pipeline_error": null,
+    "checks": {
+      "solver_exit_zero": true,
+      "solver_reached_end": true,
+      "configured_iterations_finished": true,
+      "finite_history": true,
+      "history_reaches_latest_field": true,
+      "complete_200_iteration_window": true,
+      "inlet_outlet_flow_directions": true,
+      "pressure_drop_positive": true,
+      "base_warmer_than_inlet": true,
+      "mass_imbalance_below_0_01_percent": true,
+      "advective_energy_difference_below_2_percent": true,
+      "base_temperature_stable_within_0_01_K": true,
+      "pressure_stable_within_0_001_Pa": true,
+      "fluid_mesh_OK": true,
+      "fluid_temperature_finite": true,
+      "solid_mesh_OK": true,
+      "solid_temperature_finite": true,
+      "fluid_U_finite": true,
+      "fluid_p_finite": true,
+      "final_pressure_linear_target_met": true,
+      "all_pressure_linear_targets_met": true,
+      "exactly_1000_iterations": true,
+      "solved_geometry_matches": true,
+      "base_max_stable_within_0_01_K": true
+    },
+    "failed_checks": [],
+    "warnings": [
+      "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+      "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+    ],
+    "pressure": {
+      "solver": "PCG",
+      "last_initial_residual": 4.47061275891e-08,
+      "last_final_residual": 9.75868843913e-10,
+      "configured_absolute_tolerance": 1e-09,
+      "configured_relative_tolerance": 0.01,
+      "configured_max_iterations": 1000,
+      "last_inner_iterations": 74,
+      "last_target_met": true,
+      "last_absolute_target_met": true,
+      "last_hit_iteration_cap": false,
+      "solves_missing_target": 0,
+      "solves_total": 1000,
+      "all_targets_met": true,
+      "max_observed_inner_iterations": 128,
+      "solves_hitting_iteration_cap": 0,
+      "last_200_solves_max_final_residual": 3.8826477248e-09,
+      "scope": "Inner pressure linear solves; does not establish overall nonlinear convergence."
+    },
+    "last_outer_step_linear_solves": [
+      {
+        "field": "Ux",
+        "initial": 2.50921330884e-09,
+        "final": 5.74179257474e-11,
+        "inner_iterations": 1
+      },
+      {
+        "field": "Uy",
+        "initial": 1.2118357113e-08,
+        "final": 1.0946028001e-11,
+        "inner_iterations": 1
+      },
+      {
+        "field": "Uz",
+        "initial": 4.28349142179e-09,
+        "final": 3.15261466747e-12,
+        "inner_iterations": 1
+      },
+      {
+        "field": "h",
+        "initial": 1.86694414706e-09,
+        "final": 4.26568945732e-11,
+        "inner_iterations": 1
+      },
+      {
+        "field": "p_rgh",
+        "initial": 4.47061275891e-08,
+        "final": 9.75868843913e-10,
+        "inner_iterations": 74
+      },
+      {
+        "field": "h",
+        "initial": 3.35599118877e-09,
+        "final": 8.62500333972e-11,
+        "inner_iterations": 123
+      }
+    ]
+  },
+  {
+    "pair_index": 8243,
+    "pipeline_error": null,
+    "checks": {
+      "solver_exit_zero": true,
+      "solver_reached_end": true,
+      "configured_iterations_finished": true,
+      "finite_history": true,
+      "history_reaches_latest_field": true,
+      "complete_200_iteration_window": true,
+      "inlet_outlet_flow_directions": true,
+      "pressure_drop_positive": true,
+      "base_warmer_than_inlet": true,
+      "mass_imbalance_below_0_01_percent": true,
+      "advective_energy_difference_below_2_percent": true,
+      "base_temperature_stable_within_0_01_K": true,
+      "pressure_stable_within_0_001_Pa": true,
+      "fluid_mesh_OK": true,
+      "fluid_temperature_finite": true,
+      "solid_mesh_OK": true,
+      "solid_temperature_finite": true,
+      "fluid_U_finite": true,
+      "fluid_p_finite": true,
+      "final_pressure_linear_target_met": true,
+      "all_pressure_linear_targets_met": true,
+      "exactly_1000_iterations": true,
+      "solved_geometry_matches": true,
+      "base_max_stable_within_0_01_K": true
+    },
+    "failed_checks": [],
+    "warnings": [
+      "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+      "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+    ],
+    "pressure": {
+      "solver": "PCG",
+      "last_initial_residual": 1.14657113251e-08,
+      "last_final_residual": 9.31869663914e-10,
+      "configured_absolute_tolerance": 1e-09,
+      "configured_relative_tolerance": 0.01,
+      "configured_max_iterations": 1000,
+      "last_inner_iterations": 3,
+      "last_target_met": true,
+      "last_absolute_target_met": true,
+      "last_hit_iteration_cap": false,
+      "solves_missing_target": 0,
+      "solves_total": 1000,
+      "all_targets_met": true,
+      "max_observed_inner_iterations": 126,
+      "solves_hitting_iteration_cap": 0,
+      "last_200_solves_max_final_residual": 9.98914815433e-10,
+      "scope": "Inner pressure linear solves; does not establish overall nonlinear convergence."
+    },
+    "last_outer_step_linear_solves": [
+      {
+        "field": "Ux",
+        "initial": 7.44596549415e-12,
+        "final": 7.44596549415e-12,
+        "inner_iterations": 0
+      },
+      {
+        "field": "Uy",
+        "initial": 1.59358523668e-10,
+        "final": 4.18259683392e-12,
+        "inner_iterations": 1
+      },
+      {
+        "field": "Uz",
+        "initial": 3.93790296176e-11,
+        "final": 3.93790296176e-11,
+        "inner_iterations": 0
+      },
+      {
+        "field": "h",
+        "initial": 8.68147458976e-11,
+        "final": 8.68147458976e-11,
+        "inner_iterations": 0
+      },
+      {
+        "field": "p_rgh",
+        "initial": 1.14657113251e-08,
+        "final": 9.31869663914e-10,
+        "inner_iterations": 3
+      },
+      {
+        "field": "h",
+        "initial": 7.58928780873e-11,
+        "final": 7.58928780873e-11,
+        "inner_iterations": 0
+      }
+    ]
+  },
+  {
+    "pair_index": 10495,
+    "pipeline_error": null,
+    "checks": {
+      "solver_exit_zero": true,
+      "solver_reached_end": true,
+      "configured_iterations_finished": true,
+      "finite_history": true,
+      "history_reaches_latest_field": true,
+      "complete_200_iteration_window": true,
+      "inlet_outlet_flow_directions": true,
+      "pressure_drop_positive": true,
+      "base_warmer_than_inlet": true,
+      "mass_imbalance_below_0_01_percent": true,
+      "advective_energy_difference_below_2_percent": true,
+      "base_temperature_stable_within_0_01_K": true,
+      "pressure_stable_within_0_001_Pa": true,
+      "fluid_mesh_OK": true,
+      "fluid_temperature_finite": true,
+      "solid_mesh_OK": true,
+      "solid_temperature_finite": true,
+      "fluid_U_finite": true,
+      "fluid_p_finite": true,
+      "final_pressure_linear_target_met": true,
+      "all_pressure_linear_targets_met": true,
+      "exactly_1000_iterations": true,
+      "solved_geometry_matches": true,
+      "base_max_stable_within_0_01_K": true
+    },
+    "failed_checks": [],
+    "warnings": [
+      "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+      "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+    ],
+    "pressure": {
+      "solver": "PCG",
+      "last_initial_residual": 1.38353843692e-08,
+      "last_final_residual": 9.27225213451e-10,
+      "configured_absolute_tolerance": 1e-09,
+      "configured_relative_tolerance": 0.01,
+      "configured_max_iterations": 1000,
+      "last_inner_iterations": 6,
+      "last_target_met": true,
+      "last_absolute_target_met": true,
+      "last_hit_iteration_cap": false,
+      "solves_missing_target": 0,
+      "solves_total": 1000,
+      "all_targets_met": true,
+      "max_observed_inner_iterations": 138,
+      "solves_hitting_iteration_cap": 0,
+      "last_200_solves_max_final_residual": 9.99661158891e-10,
+      "scope": "Inner pressure linear solves; does not establish overall nonlinear convergence."
+    },
+    "last_outer_step_linear_solves": [
+      {
+        "field": "Ux",
+        "initial": 1.14816371878e-11,
+        "final": 1.14816371878e-11,
+        "inner_iterations": 0
+      },
+      {
+        "field": "Uy",
+        "initial": 1.09860820101e-10,
+        "final": 3.32016177887e-12,
+        "inner_iterations": 1
+      },
+      {
+        "field": "Uz",
+        "initial": 3.16773592393e-11,
+        "final": 3.16773592393e-11,
+        "inner_iterations": 0
+      },
+      {
+        "field": "h",
+        "initial": 9.4865127854e-11,
+        "final": 9.4865127854e-11,
+        "inner_iterations": 0
+      },
+      {
+        "field": "p_rgh",
+        "initial": 1.38353843692e-08,
+        "final": 9.27225213451e-10,
+        "inner_iterations": 6
+      },
+      {
+        "field": "h",
+        "initial": 1.35043776755e-10,
+        "final": 6.72068107891e-11,
+        "inner_iterations": 1
+      }
+    ]
+  },
+  {
+    "pair_index": 11389,
+    "pipeline_error": null,
+    "checks": {
+      "solver_exit_zero": true,
+      "solver_reached_end": true,
+      "configured_iterations_finished": true,
+      "finite_history": true,
+      "history_reaches_latest_field": true,
+      "complete_200_iteration_window": true,
+      "inlet_outlet_flow_directions": true,
+      "pressure_drop_positive": true,
+      "base_warmer_than_inlet": true,
+      "mass_imbalance_below_0_01_percent": true,
+      "advective_energy_difference_below_2_percent": true,
+      "base_temperature_stable_within_0_01_K": true,
+      "pressure_stable_within_0_001_Pa": true,
+      "fluid_mesh_OK": true,
+      "fluid_temperature_finite": true,
+      "solid_mesh_OK": true,
+      "solid_temperature_finite": true,
+      "fluid_U_finite": true,
+      "fluid_p_finite": true,
+      "final_pressure_linear_target_met": true,
+      "all_pressure_linear_targets_met": true,
+      "exactly_1000_iterations": true,
+      "solved_geometry_matches": true,
+      "base_max_stable_within_0_01_K": true
+    },
+    "failed_checks": [],
+    "warnings": [
+      "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+      "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+    ],
+    "pressure": {
+      "solver": "PCG",
+      "last_initial_residual": 3.5149125456e-06,
+      "last_final_residual": 3.35598982305e-08,
+      "configured_absolute_tolerance": 1e-09,
+      "configured_relative_tolerance": 0.01,
+      "configured_max_iterations": 1000,
+      "last_inner_iterations": 110,
+      "last_target_met": true,
+      "last_absolute_target_met": false,
+      "last_hit_iteration_cap": false,
+      "solves_missing_target": 0,
+      "solves_total": 1000,
+      "all_targets_met": true,
+      "max_observed_inner_iterations": 162,
+      "solves_hitting_iteration_cap": 0,
+      "last_200_solves_max_final_residual": 1.07730353891e-07,
+      "scope": "Inner pressure linear solves; does not establish overall nonlinear convergence."
+    },
+    "last_outer_step_linear_solves": [
+      {
+        "field": "Ux",
+        "initial": 5.03313800197e-07,
+        "final": 3.37274734642e-10,
+        "inner_iterations": 1
+      },
+      {
+        "field": "Uy",
+        "initial": 1.34901339147e-06,
+        "final": 1.34151338231e-09,
+        "inner_iterations": 1
+      },
+      {
+        "field": "Uz",
+        "initial": 5.80649049807e-07,
+        "final": 5.34726240633e-10,
+        "inner_iterations": 1
+      },
+      {
+        "field": "h",
+        "initial": 5.39602012797e-07,
+        "final": 2.50948906493e-09,
+        "inner_iterations": 2
+      },
+      {
+        "field": "p_rgh",
+        "initial": 3.5149125456e-06,
+        "final": 3.35598982305e-08,
+        "inner_iterations": 110
+      },
+      {
+        "field": "h",
+        "initial": 1.96498396287e-06,
+        "final": 1.85075073991e-08,
+        "inner_iterations": 130
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "tests_passed": 13,
+  "cpu_only": true,
+  "pairs": 12000,
+  "all_saved_pairs_gate_exact_match": true,
+  "separate_cli_reload_max_abs_difference": 4.589557647705078e-06,
+  "separate_cli_gate_mask_different_pixels": 0,
+  "verification_count": 12
+}

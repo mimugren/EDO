@@ -1,0 +1,175 @@
+{
+  "status": "completed",
+  "device": "cpu",
+  "torch_version": "2.9.1+cpu",
+  "cuda_build": null,
+  "best_epoch": 56,
+  "epochs_run": 60,
+  "test_samples": 1200,
+  "latent_dim": 128,
+  "parameters": 548602,
+  "gate": 0.05,
+  "metrics": {
+    "previous_ae": {
+      "mae": 0.01812993362545967,
+      "rmse": 0.06926804780960083,
+      "height_error_p95": 0.07843346893787384,
+      "mean_occupied_iou_at_gate": 0.8842167260480093,
+      "gradient_mae": 0.026967033743858337,
+      "target_edge_gradient_mae": 0.15882976773569601
+    },
+    "fine_tuned_ae_before_deblur": {
+      "mae": 0.02821245789527893,
+      "rmse": 0.07574907690286636,
+      "height_error_p95": 0.13405069708824158,
+      "mean_occupied_iou_at_gate": 0.8644062742942386,
+      "gradient_mae": 0.03130207769572735,
+      "target_edge_gradient_mae": 0.2110794284644662
+    },
+    "after_deblur": {
+      "mae": 0.012660058215260506,
+      "rmse": 0.0718366727232933,
+      "height_error_p95": 0.030260860919952393,
+      "mean_occupied_iou_at_gate": 0.9339532224699193,
+      "gradient_mae": 0.019058378413319588,
+      "target_edge_gradient_mae": 0.12053652137798715
+    },
+    "gated_final_vs_gated_input": {
+      "mae": 0.012660263106226921,
+      "rmse": 0.07189106196165085,
+      "height_error_p95": 0.030211806297302246,
+      "mean_occupied_iou_at_gate": 0.9339532224699193,
+      "gradient_mae": 0.019061115570366383,
+      "target_edge_gradient_mae": 0.12056613936638173
+    }
+  },
+  "per_family": {
+    "parallel_ribs": {
+      "previous_ae": {
+        "mae": 0.010830365121364594,
+        "rmse": 0.04567573592066765,
+        "height_error_p95": 0.03935542702674866,
+        "mean_occupied_iou_at_gate": 0.9429638661345047,
+        "gradient_mae": 0.015649403911083937,
+        "target_edge_gradient_mae": 0.0870418000549629
+      },
+      "after_deblur": {
+        "mae": 0.0066949473693966866,
+        "rmse": 0.044367991387844086,
+        "height_error_p95": 0.02171039953827858,
+        "mean_occupied_iou_at_gate": 0.979337370754034,
+        "gradient_mae": 0.008839529938995838,
+        "target_edge_gradient_mae": 0.05488410435992862
+      }
+    },
+    "curved_ribs": {
+      "previous_ae": {
+        "mae": 0.017435947433114052,
+        "rmse": 0.06861915439367294,
+        "height_error_p95": 0.06312353909015656,
+        "mean_occupied_iou_at_gate": 0.9093677804338841,
+        "gradient_mae": 0.025993664748966694,
+        "target_edge_gradient_mae": 0.14075861675406434
+      },
+      "after_deblur": {
+        "mae": 0.013300064019858837,
+        "rmse": 0.07382848113775253,
+        "height_error_p95": 0.02988371253013611,
+        "mean_occupied_iou_at_gate": 0.9395798368613703,
+        "gradient_mae": 0.019741591066122055,
+        "target_edge_gradient_mae": 0.11522018828138322
+      }
+    },
+    "branching_ribs": {
+      "previous_ae": {
+        "mae": 0.014923801645636559,
+        "rmse": 0.0609549917280674,
+        "height_error_p95": 0.06713638454675674,
+        "mean_occupied_iou_at_gate": 0.8766887198930564,
+        "gradient_mae": 0.023384246975183487,
+        "target_edge_gradient_mae": 0.15850377153254797
+      },
+      "after_deblur": {
+        "mae": 0.010092983022332191,
+        "rmse": 0.06289848685264587,
+        "height_error_p95": 0.0273643396794796,
+        "mean_occupied_iou_at_gate": 0.9314995880578768,
+        "gradient_mae": 0.015840754844248295,
+        "target_edge_gradient_mae": 0.11650381588225611
+      }
+    },
+    "radial_fins": {
+      "previous_ae": {
+        "mae": 0.014547190628945827,
+        "rmse": 0.059543222188949585,
+        "height_error_p95": 0.06858564913272858,
+        "mean_occupied_iou_at_gate": 0.8666208164916307,
+        "gradient_mae": 0.023099844343960285,
+        "target_edge_gradient_mae": 0.17286326897382337
+      },
+      "after_deblur": {
+        "mae": 0.009051237255334854,
+        "rmse": 0.05991031229496002,
+        "height_error_p95": 0.026672661304473877,
+        "mean_occupied_iou_at_gate": 0.9436541840930741,
+        "gradient_mae": 0.014367785304784775,
+        "target_edge_gradient_mae": 0.11524131250999736
+      }
+    },
+    "graded_pin_field": {
+      "previous_ae": {
+        "mae": 0.016948791220784187,
+        "rmse": 0.0671452209353447,
+        "height_error_p95": 0.06848748028278351,
+        "mean_occupied_iou_at_gate": 0.884083998228164,
+        "gradient_mae": 0.024630142375826836,
+        "target_edge_gradient_mae": 0.15370301149014318
+      },
+      "after_deblur": {
+        "mae": 0.012447655200958252,
+        "rmse": 0.07092003524303436,
+        "height_error_p95": 0.03169329836964607,
+        "mean_occupied_iou_at_gate": 0.9277342141942572,
+        "gradient_mae": 0.018502995371818542,
+        "target_edge_gradient_mae": 0.12848235369290478
+      }
+    },
+    "warped_lattice": {
+      "previous_ae": {
+        "mae": 0.03409349545836449,
+        "rmse": 0.1011144146323204,
+        "height_error_p95": 0.2121431827545166,
+        "mean_occupied_iou_at_gate": 0.8255751751068163,
+        "gradient_mae": 0.0490448921918869,
+        "target_edge_gradient_mae": 0.21955566616571007
+      },
+      "after_deblur": {
+        "mae": 0.024373460561037064,
+        "rmse": 0.10473188012838364,
+        "height_error_p95": 0.05423567071557045,
+        "mean_occupied_iou_at_gate": 0.8819141408589034,
+        "gradient_mae": 0.03705761022865772,
+        "target_edge_gradient_mae": 0.17184006568072666
+      }
+    }
+  },
+  "displayed_test_positions": [
+    576,
+    308,
+    678,
+    536,
+    635,
+    148,
+    469
+  ],
+  "dataset_sha256": "17cf24e5e206f9a9b2b4ff121b9b39bf541cb2240e3763785ec1cb4b781a130b",
+  "total_elapsed_seconds": 378.0694459999213,
+  "method": "Learned residual deblurring CNN, warmup then joint AE fine-tuning; no assumed blur kernel; final-output L1 + MSE + gradient supervision + occupancy BCE and soft Dice supervision",
+  "comparison_limit": "Additional training and a changed loss also contribute; this comparison does not isolate the benefit of adding a deblurring head.",
+  "mask_loss": {
+    "threshold": 0.05,
+    "temperature": 0.01,
+    "bce_weight": 0.01,
+    "dice_weight": 0.05
+  }
+}

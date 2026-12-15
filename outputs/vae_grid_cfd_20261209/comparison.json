@@ -1,0 +1,583 @@
+{
+  "planned": 412,
+  "finished": 412,
+  "eligible": 411,
+  "eligible_vae": 399,
+  "eligible_controls": 12,
+  "with_warnings": 399,
+  "requires_review": [
+    {
+      "id": "g17c09",
+      "kind": "vae",
+      "row": 17,
+      "column": 9,
+      "z0": -0.189118430018425,
+      "z1": 0.9345892667770386,
+      "index": 328,
+      "fin_volume_mm3": 833.984375,
+      "height_max_mm": 9,
+      "footprint_fraction": 0.6396484375,
+      "geometry_sha256": "c55c2c2d96773ff8d2dc731b15bd5584dc8539e99f07a1c3146dbd4ac7edb7b0",
+      "native_fin_volume_mm3": 823.4375,
+      "base_max_C": 55.3682909977,
+      "base_mean_C": 54.622054659000014,
+      "pressure_drop_Pa": 1.2562916000024416,
+      "status": "requires_review",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_grid_cfd_20261209_g17c09_i1000\\summary.json",
+      "warnings": [
+        "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+        "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+      ],
+      "solver_elapsed_seconds": 100.06921729999976,
+      "iterations": 1000,
+      "relative_mass_imbalance": 7.177793166212398e-07,
+      "relative_advective_energy_difference": 0.005322491971666565,
+      "failed_checks": [
+        "pressure_stable_within_0_001_Pa"
+      ],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_grid_cfd_20261209_g17c09_i400_r2",
+          "status": "requires_review",
+          "failed_checks": [
+            "base_temperature_stable_within_0_01_K",
+            "pressure_stable_within_0_001_Pa"
+          ]
+        },
+        {
+          "iterations": 1000,
+          "run_name": "vae_grid_cfd_20261209_g17c09_i1000",
+          "status": "requires_review",
+          "failed_checks": [
+            "pressure_stable_within_0_001_Pa"
+          ]
+        }
+      ],
+      "pareto": false
+    }
+  ],
+  "execution_failures": [],
+  "eligible_objective_spans": {
+    "vae": {
+      "base_max_C": [
+        51.2498525899,
+        65.18668479900003
+      ],
+      "base_mean_C": [
+        50.315220336799996,
+        64.51489613620004
+      ],
+      "pressure_drop_Pa": [
+        0.6305978000018513,
+        1.2562193000048865
+      ]
+    },
+    "conventional": {
+      "base_max_C": [
+        45.366358079400015,
+        61.9935015268
+      ],
+      "base_mean_C": [
+        44.361886294000044,
+        61.203867122199995
+      ],
+      "pressure_drop_Pa": [
+        0.5760605999967083,
+        1.4416807999950834
+      ]
+    }
+  },
+  "pareto": [
+    {
+      "id": "parallel_plate_q25",
+      "kind": "conventional",
+      "family": "parallel_plate",
+      "target_fin_volume_mm3": 480.37109375,
+      "fin_height_mm": 3,
+      "fin_count": 5,
+      "thickness_mm": 1.875,
+      "length_mm": 18,
+      "index": 400,
+      "fin_volume_mm3": 459.375,
+      "height_max_mm": 3,
+      "footprint_fraction": 0.3828125,
+      "geometry_sha256": "1810e184f7012bc183a602a621338ebb5e45eff096b154902df24817aceb37cc",
+      "base_max_C": 61.9935015268,
+      "base_mean_C": 61.203867122199995,
+      "pressure_drop_Pa": 0.5760605999967083,
+      "status": "completed",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_grid_cfd_20261209_parallel_plate_q25_i400_r2\\summary.json",
+      "warnings": [],
+      "solver_elapsed_seconds": 39.48234599999978,
+      "iterations": 400,
+      "relative_mass_imbalance": 7.455322228554126e-11,
+      "relative_advective_energy_difference": 0.0014056509291665575,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_grid_cfd_20261209_parallel_plate_q25_i400_r2",
+          "status": "completed",
+          "failed_checks": []
+        }
+      ],
+      "pareto": true
+    },
+    {
+      "id": "inline_circular_q25",
+      "kind": "conventional",
+      "family": "inline_circular",
+      "target_fin_volume_mm3": 480.37109375,
+      "fin_height_mm": 6,
+      "pin_count": 25,
+      "pitch_mm": 3.6,
+      "diameter_x_mm": 1.9800000000000002,
+      "diameter_y_mm": 1.9800000000000002,
+      "index": 401,
+      "fin_volume_mm3": 468.75,
+      "height_max_mm": 6,
+      "footprint_fraction": 0.1953125,
+      "geometry_sha256": "c9e4fc048b6fb62349be1f3fdcd67b5bc3fb2f19c34fd15fc73907b9b4a1f62f",
+      "base_max_C": 50.94204890840001,
+      "base_mean_C": 49.98184299030004,
+      "pressure_drop_Pa": 0.9397258999961196,
+      "status": "completed",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_grid_cfd_20261209_inline_circular_q25_i400_r2\\summary.json",
+      "warnings": [],
+      "solver_elapsed_seconds": 40.71868220000033,
+      "iterations": 400,
+      "relative_mass_imbalance": 5.934674859921356e-11,
+      "relative_advective_energy_difference": 0.0010379571916666979,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_grid_cfd_20261209_inline_circular_q25_i400_r2",
+          "status": "completed",
+          "failed_checks": []
+        }
+      ],
+      "pareto": true
+    },
+    {
+      "id": "parallel_plate_q50",
+      "kind": "conventional",
+      "family": "parallel_plate",
+      "target_fin_volume_mm3": 544.53125,
+      "fin_height_mm": 5,
+      "fin_count": 5,
+      "thickness_mm": 1.25,
+      "length_mm": 18,
+      "index": 404,
+      "fin_volume_mm3": 546.875,
+      "height_max_mm": 5,
+      "footprint_fraction": 0.2734375,
+      "geometry_sha256": "831f09d91c839c356ee61892dd6cab849cfe5c405ebbbc79fddc9621859684e6",
+      "base_max_C": 51.06773335310004,
+      "base_mean_C": 50.2100010346,
+      "pressure_drop_Pa": 0.6654993999982253,
+      "status": "completed",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_grid_cfd_20261209_parallel_plate_q50_i400_r2\\summary.json",
+      "warnings": [],
+      "solver_elapsed_seconds": 40.15510499999982,
+      "iterations": 400,
+      "relative_mass_imbalance": 3.315821960522964e-11,
+      "relative_advective_energy_difference": 0.0010074356866666505,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_grid_cfd_20261209_parallel_plate_q50_i400_r2",
+          "status": "completed",
+          "failed_checks": []
+        }
+      ],
+      "pareto": true
+    },
+    {
+      "id": "staggered_elliptic_q50",
+      "kind": "conventional",
+      "family": "staggered_elliptic",
+      "target_fin_volume_mm3": 544.53125,
+      "fin_height_mm": 8,
+      "pin_count": 23,
+      "pitch_mm": 3.6,
+      "diameter_x_mm": 2.268,
+      "diameter_y_mm": 1.62,
+      "index": 407,
+      "fin_volume_mm3": 537.5,
+      "height_max_mm": 8,
+      "footprint_fraction": 0.16796875,
+      "geometry_sha256": "c592b370584d4650274e62cb1f99bfa2254df03a7427a302a1abbf106feb683e",
+      "base_max_C": 45.366358079400015,
+      "base_mean_C": 44.361886294000044,
+      "pressure_drop_Pa": 1.4416807999950834,
+      "status": "completed",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_grid_cfd_20261209_staggered_elliptic_q50_i400_r2\\summary.json",
+      "warnings": [],
+      "solver_elapsed_seconds": 39.9637316999997,
+      "iterations": 400,
+      "relative_mass_imbalance": 6.992737582430233e-10,
+      "relative_advective_energy_difference": 0.0008982583816667204,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_grid_cfd_20261209_staggered_elliptic_q50_i400_r2",
+          "status": "completed",
+          "failed_checks": []
+        }
+      ],
+      "pareto": true
+    },
+    {
+      "id": "inline_circular_q75",
+      "kind": "conventional",
+      "family": "inline_circular",
+      "target_fin_volume_mm3": 612.3046875,
+      "fin_height_mm": 8,
+      "pin_count": 16,
+      "pitch_mm": 4.5,
+      "diameter_x_mm": 2.475,
+      "diameter_y_mm": 2.475,
+      "index": 409,
+      "fin_volume_mm3": 600.0,
+      "height_max_mm": 8,
+      "footprint_fraction": 0.1875,
+      "geometry_sha256": "0a24ba1d83d8f3d51650404b084f69a040124cbc08f48307e0f2eaaf42fb1762",
+      "base_max_C": 46.923532551200026,
+      "base_mean_C": 46.00360445130002,
+      "pressure_drop_Pa": 1.067857300004107,
+      "status": "completed",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_grid_cfd_20261209_inline_circular_q75_i400_r2\\summary.json",
+      "warnings": [],
+      "solver_elapsed_seconds": 38.06480180000017,
+      "iterations": 400,
+      "relative_mass_imbalance": 2.631526949283836e-10,
+      "relative_advective_energy_difference": 0.0008935861041666401,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_grid_cfd_20261209_inline_circular_q75_i400_r2",
+          "status": "completed",
+          "failed_checks": []
+        }
+      ],
+      "pareto": true
+    }
+  ],
+  "conventional_comparison": [
+    {
+      "control": "parallel_plate_q25",
+      "n_vae_within_5pct_volume": 60,
+      "n_vae_dominate_unrestricted": 0,
+      "matched_vae_dominating": [],
+      "matched_vae_dominated": [
+        "g03c12",
+        "g03c18",
+        "g04c04",
+        "g04c09",
+        "g04c12",
+        "g14c04",
+        "g19c06"
+      ]
+    },
+    {
+      "control": "inline_circular_q25",
+      "n_vae_within_5pct_volume": 63,
+      "n_vae_dominate_unrestricted": 0,
+      "matched_vae_dominating": [],
+      "matched_vae_dominated": [
+        "g06c03"
+      ]
+    },
+    {
+      "control": "staggered_circular_q25",
+      "n_vae_within_5pct_volume": 62,
+      "n_vae_dominate_unrestricted": 117,
+      "matched_vae_dominating": [
+        "g01c16",
+        "g01c18",
+        "g02c09",
+        "g02c11",
+        "g03c10",
+        "g03c16",
+        "g03c20",
+        "g04c15",
+        "g05c10",
+        "g05c15",
+        "g06c09",
+        "g07c03",
+        "g07c06",
+        "g07c19",
+        "g08c08",
+        "g08c16",
+        "g09c19",
+        "g11c18",
+        "g12c06",
+        "g13c07",
+        "g13c19",
+        "g14c06",
+        "g14c09",
+        "g16c18",
+        "g17c07",
+        "g17c10",
+        "g17c11",
+        "g17c19",
+        "g18c14",
+        "g19c15"
+      ],
+      "matched_vae_dominated": [
+        "g06c17",
+        "g09c20",
+        "g14c04",
+        "g19c14"
+      ]
+    },
+    {
+      "control": "staggered_elliptic_q25",
+      "n_vae_within_5pct_volume": 59,
+      "n_vae_dominate_unrestricted": 6,
+      "matched_vae_dominating": [
+        "g05c15",
+        "g06c09",
+        "g07c19",
+        "g17c11"
+      ],
+      "matched_vae_dominated": [
+        "g06c03",
+        "g06c17",
+        "g09c20",
+        "g12c14",
+        "g13c19",
+        "g14c04",
+        "g18c06",
+        "g19c15"
+      ]
+    },
+    {
+      "control": "parallel_plate_q50",
+      "n_vae_within_5pct_volume": 90,
+      "n_vae_dominate_unrestricted": 0,
+      "matched_vae_dominating": [],
+      "matched_vae_dominated": [
+        "g01c13",
+        "g02c01",
+        "g02c18",
+        "g03c13",
+        "g03c14",
+        "g03c19",
+        "g04c01",
+        "g04c02",
+        "g04c05",
+        "g05c05",
+        "g05c12",
+        "g05c13",
+        "g05c16",
+        "g05c17",
+        "g05c19",
+        "g06c04",
+        "g06c07",
+        "g06c12",
+        "g06c15",
+        "g07c08",
+        "g07c09",
+        "g07c10",
+        "g07c12",
+        "g07c14",
+        "g07c17",
+        "g08c02",
+        "g08c03",
+        "g08c04",
+        "g08c06",
+        "g08c14",
+        "g08c15",
+        "g09c03",
+        "g09c05",
+        "g09c06",
+        "g09c11",
+        "g09c13",
+        "g09c16",
+        "g09c17",
+        "g10c07",
+        "g10c08",
+        "g10c09",
+        "g10c10",
+        "g10c13",
+        "g10c15",
+        "g10c18",
+        "g10c20",
+        "g11c01",
+        "g11c02",
+        "g11c06",
+        "g11c11",
+        "g11c12",
+        "g11c13",
+        "g11c14",
+        "g11c17",
+        "g11c19",
+        "g12c03",
+        "g12c07",
+        "g12c08",
+        "g12c09",
+        "g12c11",
+        "g12c15",
+        "g12c20",
+        "g13c03",
+        "g13c05",
+        "g13c12",
+        "g13c13",
+        "g13c14",
+        "g13c15",
+        "g13c17",
+        "g14c11",
+        "g14c15",
+        "g14c20",
+        "g15c11",
+        "g15c14",
+        "g15c19",
+        "g16c03",
+        "g16c07",
+        "g16c10",
+        "g17c02",
+        "g17c06",
+        "g17c14",
+        "g17c15",
+        "g17c18",
+        "g18c08",
+        "g18c09",
+        "g18c11",
+        "g19c11",
+        "g20c03",
+        "g20c10",
+        "g20c19"
+      ]
+    },
+    {
+      "control": "inline_circular_q50",
+      "n_vae_within_5pct_volume": 90,
+      "n_vae_dominate_unrestricted": 0,
+      "matched_vae_dominating": [],
+      "matched_vae_dominated": [
+        "g13c14",
+        "g20c03"
+      ]
+    },
+    {
+      "control": "staggered_circular_q50",
+      "n_vae_within_5pct_volume": 94,
+      "n_vae_dominate_unrestricted": 0,
+      "matched_vae_dominating": [],
+      "matched_vae_dominated": []
+    },
+    {
+      "control": "staggered_elliptic_q50",
+      "n_vae_within_5pct_volume": 94,
+      "n_vae_dominate_unrestricted": 0,
+      "matched_vae_dominating": [],
+      "matched_vae_dominated": []
+    },
+    {
+      "control": "parallel_plate_q75",
+      "n_vae_within_5pct_volume": 65,
+      "n_vae_dominate_unrestricted": 0,
+      "matched_vae_dominating": [],
+      "matched_vae_dominated": [
+        "g01c04",
+        "g01c09",
+        "g02c04",
+        "g02c05",
+        "g02c07",
+        "g02c13",
+        "g03c08",
+        "g04c06",
+        "g04c13",
+        "g04c16",
+        "g05c04",
+        "g07c04",
+        "g07c07",
+        "g07c16",
+        "g08c01",
+        "g08c05",
+        "g08c17",
+        "g08c20",
+        "g09c08",
+        "g10c17",
+        "g11c03",
+        "g12c01",
+        "g12c04",
+        "g13c01",
+        "g13c02",
+        "g13c04",
+        "g13c09",
+        "g14c01",
+        "g14c03",
+        "g14c07",
+        "g14c10",
+        "g14c17",
+        "g15c08",
+        "g16c02",
+        "g16c05",
+        "g16c17",
+        "g17c13",
+        "g17c20",
+        "g18c01",
+        "g18c03",
+        "g18c10",
+        "g18c20",
+        "g19c03",
+        "g19c04",
+        "g19c19",
+        "g20c01",
+        "g20c04",
+        "g20c08",
+        "g20c16"
+      ]
+    },
+    {
+      "control": "inline_circular_q75",
+      "n_vae_within_5pct_volume": 74,
+      "n_vae_dominate_unrestricted": 0,
+      "matched_vae_dominating": [],
+      "matched_vae_dominated": [
+        "g03c11",
+        "g14c10",
+        "g14c16",
+        "g14c17",
+        "g15c06",
+        "g15c15",
+        "g18c03",
+        "g19c10"
+      ]
+    },
+    {
+      "control": "staggered_circular_q75",
+      "n_vae_within_5pct_volume": 78,
+      "n_vae_dominate_unrestricted": 18,
+      "matched_vae_dominating": [
+        "g14c08",
+        "g15c10",
+        "g15c15",
+        "g16c08"
+      ],
+      "matched_vae_dominated": [
+        "g14c10"
+      ]
+    },
+    {
+      "control": "staggered_elliptic_q75",
+      "n_vae_within_5pct_volume": 74,
+      "n_vae_dominate_unrestricted": 0,
+      "matched_vae_dominating": [],
+      "matched_vae_dominated": [
+        "g14c10",
+        "g14c17",
+        "g15c06",
+        "g15c15",
+        "g18c03"
+      ]
+    }
+  ]
+}

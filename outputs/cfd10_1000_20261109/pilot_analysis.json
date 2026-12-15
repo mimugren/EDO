@@ -1,0 +1,479 @@
+{
+  "created_utc": "2026-11-09T13:07:20.023743+00:00",
+  "batch_status": "batch_finished_review_required",
+  "n_attempted": 10,
+  "n_with_summary": 10,
+  "n_eligible": 10,
+  "excluded_pair_indices": [],
+  "eligibility": "Existing 21 CFD checks, exactly 1000 iterations, actual solved geometry match, and last-200 maximum-temperature span <0.01K. Mesh boundary-contact advisories retained separately.",
+  "diversity": {
+    "families": 6,
+    "unique_meshed_shapes": 10,
+    "mask_iou_pairwise_min_median_max": [
+      0.06266846361185983,
+      0.21029572836801752,
+      0.486950986632718
+    ],
+    "height_rms_mm_pairwise_min_median_max": [
+      1.7606920858269768,
+      3.5730381417639525,
+      5.021894203059116
+    ],
+    "latent_rms_pairwise_min_median_max": [
+      0.6708304519903135,
+      1.581651330865948,
+      2.2523741131890636
+    ]
+  },
+  "models": {
+    "latent128__base_max_C": {
+      "metrics": {
+        "n": 10,
+        "loo_mae": 7.133847651646576,
+        "loo_rmse": 8.317905278518069,
+        "fold_mean_rmse": 8.889167227435655,
+        "nearest_neighbor_rmse": 12.919164048369105,
+        "skill_vs_fold_mean": 0.12439992915033504,
+        "loo_R2": -0.0809877417897098,
+        "spearman": 0.006060606060606061,
+        "nominal_95pct_coverage": 0.8,
+        "mean_95pct_interval_width": 28.922612072210143,
+        "target_min": 41.76416378030001,
+        "target_max": 67.79978093440002,
+        "target_std": 8.000250504692088,
+        "length_bound_folds": 0,
+        "noise_bound_folds": 4
+      },
+      "full_fit": {
+        "length_scale": 0.5623413251903491,
+        "signal_variance": 1.0,
+        "noise_variance": 1e-06,
+        "nll": 13.908653831592996,
+        "target_mean": 55.36827345166002,
+        "target_scale": 8.000250504692088,
+        "length_at_bound": false,
+        "noise_at_bound": true
+      }
+    },
+    "latent128__pressure_drop_Pa": {
+      "metrics": {
+        "n": 10,
+        "loo_mae": 0.3816200382716491,
+        "loo_rmse": 0.5371637932186708,
+        "fold_mean_rmse": 0.6027096239211366,
+        "nearest_neighbor_rmse": 0.6563995010779913,
+        "skill_vs_fold_mean": 0.20567686551126196,
+        "loo_R2": 0.019354154952175184,
+        "spearman": 0.4666666666666666,
+        "nominal_95pct_coverage": 0.8,
+        "mean_95pct_interval_width": 1.815453751410788,
+        "target_min": 0.7082654999976512,
+        "target_max": 2.151333000001614,
+        "target_std": 0.5424386615290229,
+        "length_bound_folds": 0,
+        "noise_bound_folds": 10
+      },
+      "full_fit": {
+        "length_scale": 1.0,
+        "signal_variance": 1.0,
+        "noise_variance": 1e-06,
+        "nll": 13.137967098518368,
+        "target_mean": 1.1813515199988616,
+        "target_scale": 0.5424386615290229,
+        "length_at_bound": false,
+        "noise_at_bound": true
+      }
+    },
+    "latent_pca4__base_max_C": {
+      "metrics": {
+        "n": 10,
+        "loo_mae": 6.720142859415136,
+        "loo_rmse": 8.152547940375749,
+        "fold_mean_rmse": 8.889167227435655,
+        "nearest_neighbor_rmse": 8.23841607384012,
+        "skill_vs_fold_mean": 0.15886719782656178,
+        "loo_R2": -0.038435558238812506,
+        "spearman": 0.29696969696969694,
+        "nominal_95pct_coverage": 0.8,
+        "mean_95pct_interval_width": 21.751235438823635,
+        "target_min": 41.76416378030001,
+        "target_max": 67.79978093440002,
+        "target_std": 8.000250504692088,
+        "length_bound_folds": 2,
+        "noise_bound_folds": 7
+      },
+      "full_fit": {
+        "length_scale": 2.371373705661655,
+        "signal_variance": 1.0,
+        "noise_variance": 0.25,
+        "nll": 13.311020635394565,
+        "target_mean": 55.36827345166002,
+        "target_scale": 8.000250504692088,
+        "length_at_bound": false,
+        "noise_at_bound": true
+      }
+    },
+    "latent_pca4__pressure_drop_Pa": {
+      "metrics": {
+        "n": 10,
+        "loo_mae": 0.41775817394799947,
+        "loo_rmse": 0.5599002354413297,
+        "fold_mean_rmse": 0.6027096239211366,
+        "nearest_neighbor_rmse": 0.614987683131683,
+        "skill_vs_fold_mean": 0.13701142183964743,
+        "loo_R2": -0.06541799772883028,
+        "spearman": 0.05454545454545454,
+        "nominal_95pct_coverage": 0.8,
+        "mean_95pct_interval_width": 1.5745915895440263,
+        "target_min": 0.7082654999976512,
+        "target_max": 2.151333000001614,
+        "target_std": 0.5424386615290229,
+        "length_bound_folds": 0,
+        "noise_bound_folds": 5
+      },
+      "full_fit": {
+        "length_scale": 0.7498942093324559,
+        "signal_variance": 1.0,
+        "noise_variance": 0.001,
+        "nll": 12.726037566693295,
+        "target_mean": 1.1813515199988616,
+        "target_scale": 0.5424386615290229,
+        "length_at_bound": false,
+        "noise_at_bound": false
+      }
+    },
+    "physical4__base_max_C": {
+      "metrics": {
+        "n": 10,
+        "loo_mae": 6.111752891139708,
+        "loo_rmse": 8.070835405935085,
+        "fold_mean_rmse": 8.889167227435655,
+        "nearest_neighbor_rmse": 4.770012724687828,
+        "skill_vs_fold_mean": 0.17564395267815847,
+        "loo_R2": -0.017723515212149987,
+        "spearman": 0.1515151515151515,
+        "nominal_95pct_coverage": 0.9,
+        "mean_95pct_interval_width": 21.325749081908384,
+        "target_min": 41.76416378030001,
+        "target_max": 67.79978093440002,
+        "target_std": 8.000250504692088,
+        "length_bound_folds": 0,
+        "noise_bound_folds": 9
+      },
+      "full_fit": {
+        "length_scale": 1.7782794100389228,
+        "signal_variance": 1.0,
+        "noise_variance": 0.25,
+        "nll": 12.247441483746798,
+        "target_mean": 55.36827345166002,
+        "target_scale": 8.000250504692088,
+        "length_at_bound": false,
+        "noise_at_bound": true
+      }
+    },
+    "physical4__pressure_drop_Pa": {
+      "metrics": {
+        "n": 10,
+        "loo_mae": 0.05044871996843583,
+        "loo_rmse": 0.07263167895109843,
+        "fold_mean_rmse": 0.6027096239211366,
+        "nearest_neighbor_rmse": 0.09588244427007189,
+        "skill_vs_fold_mean": 0.9854776829381532,
+        "loo_R2": 0.9820712135038928,
+        "spearman": 0.9515151515151514,
+        "nominal_95pct_coverage": 1.0,
+        "mean_95pct_interval_width": 0.3325356806074986,
+        "target_min": 0.7082654999976512,
+        "target_max": 2.151333000001614,
+        "target_std": 0.5424386615290229,
+        "length_bound_folds": 0,
+        "noise_bound_folds": 10
+      },
+      "full_fit": {
+        "length_scale": 4.216965034285822,
+        "signal_variance": 4.0,
+        "noise_variance": 1e-06,
+        "nll": 1.8459089359914405,
+        "target_mean": 1.1813515199988616,
+        "target_scale": 0.5424386615290229,
+        "length_at_bound": false,
+        "noise_at_bound": true
+      }
+    }
+  },
+  "bo": {
+    "latent128": {
+      "objective": "Minimize base_max_C; pressure only reported, no pressure constraint specified",
+      "pool_size": 11989,
+      "observed_best_C": 41.76416378030001,
+      "max_EI_C": 0.6032881661239364,
+      "top20_mean_overlap_with_loo_refits": 0.76,
+      "loo_refit_top1_pair_indices": [
+        671,
+        2202,
+        671,
+        671,
+        671,
+        671,
+        671,
+        671,
+        17,
+        671
+      ],
+      "full_top20_pair_indices": [
+        671,
+        1138,
+        1291,
+        1071,
+        961,
+        638,
+        1270,
+        385,
+        1832,
+        267,
+        259,
+        1672,
+        481,
+        297,
+        1543,
+        1248,
+        227,
+        1450,
+        521,
+        1473
+      ],
+      "prediction_mean_range_C": [
+        47.750340626626,
+        65.85777179982085
+      ],
+      "scope": "Candidate ranking only; no candidate CFD executed and no observed BO improvement"
+    },
+    "latent_pca4": {
+      "objective": "Minimize base_max_C; pressure only reported, no pressure constraint specified",
+      "pool_size": 11989,
+      "observed_best_C": 41.76416378030001,
+      "max_EI_C": 0.4960149177207399,
+      "top20_mean_overlap_with_loo_refits": 0.6799999999999999,
+      "loo_refit_top1_pair_indices": [
+        1676,
+        7489,
+        2131,
+        3791,
+        2131,
+        2131,
+        2131,
+        2131,
+        1359,
+        2131
+      ],
+      "full_top20_pair_indices": [
+        2131,
+        1676,
+        1578,
+        2294,
+        3943,
+        2703,
+        1359,
+        101,
+        1528,
+        3283,
+        2182,
+        3644,
+        2588,
+        3791,
+        856,
+        1240,
+        185,
+        911,
+        3443,
+        1373
+      ],
+      "prediction_mean_range_C": [
+        44.13193651260569,
+        63.44613795531251
+      ],
+      "scope": "Candidate ranking only; no candidate CFD executed and no observed BO improvement"
+    },
+    "physical4": {
+      "objective": "Minimize base_max_C; pressure only reported, no pressure constraint specified",
+      "pool_size": 11989,
+      "observed_best_C": 41.76416378030001,
+      "max_EI_C": 0.4019205395108286,
+      "top20_mean_overlap_with_loo_refits": 0.43499999999999994,
+      "loo_refit_top1_pair_indices": [
+        11848,
+        3943,
+        871,
+        871,
+        11848,
+        871,
+        11848,
+        1878,
+        630,
+        871
+      ],
+      "full_top20_pair_indices": [
+        1878,
+        11848,
+        10097,
+        10178,
+        1359,
+        11592,
+        11781,
+        10271,
+        11519,
+        11420,
+        10916,
+        11016,
+        10727,
+        10746,
+        1373,
+        1528,
+        10311,
+        11657,
+        10859,
+        10404
+      ],
+      "prediction_mean_range_C": [
+        45.14300387885898,
+        62.74667198046854
+      ],
+      "scope": "Candidate ranking only; no candidate CFD executed and no observed BO improvement"
+    }
+  },
+  "analysis_runtime": {
+    "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.3.4",
+    "cpu_only": true
+  },
+  "analysis_status": "review_completed_with_recorded_caveats",
+  "CFD_summary_sha256": {
+    "cfd10_1000_20261109_01_p1081": "9563d758687ab36db7506e9075d5cc1168163b642a7274e1c2491fbf79bc540f",
+    "cfd10_1000_20261109_02_p922": "0536afce359474a86e223731a02fa92984d4f0d29a282003ab16be137d14b0b2",
+    "cfd10_1000_20261109_03_p2699": "9921cba0bd8be69a68d38326c64dd4ceacb4216099b480234bde2a560651a37c",
+    "cfd10_1000_20261109_04_p2347": "3c6256557aa3837de42d267da9bbe469763eebabc2b6110553f9539da7905f43",
+    "cfd10_1000_20261109_05_p5105": "c39a6ce1a0a4d58bf6913d3760cf9ef53bb98edb9d5baacf3032355e2714eb34",
+    "cfd10_1000_20261109_06_p4296": "df6c0507c418fd1b2741ad2578b92aa24f67d56028755cd610051b1ac0abbe96",
+    "cfd10_1000_20261109_07_p7820": "789c99639f147be6dfe31efb42c9e47e40b28d2ca319caaa5f8e77a5706a3019",
+    "cfd10_1000_20261109_08_p8243": "369508e2a79a1cdfce285782cb62458bde6b4d9b49e53b976bc06319c1e6d06e",
+    "cfd10_1000_20261109_09_p10495": "371fb290b7ba5372cbb890317e46c687f4fe9897e1e9ae5dc27aa174cdfcd69f",
+    "cfd10_1000_20261109_10_p11389": "3a063dadbae90ce472225ac22755d6163b05cf188848da240d9af4264bfded32"
+  },
+  "preprocessing": {
+    "pca4_explained_variance": 0.1632150435775087,
+    "physical_features": [
+      "fin_volume_mm3",
+      "fluid_solid_area_mm2",
+      "max_extra_height_mm",
+      "frontal_projected_area_mm2"
+    ],
+    "preprocessing": "All input transformations frozen on the unlabeled 12000-shape pool. Target normalization and GP hyperparameters refit using training rows only in each LOO fold."
+  },
+  "volume_only_linear_baseline": {
+    "base_max_C": {
+      "loo_rmse": 4.496389803318492,
+      "spearman": 0.7939393939393938,
+      "predictions": [
+        60.36801375050484,
+        44.69939090219218,
+        57.62351693210401,
+        40.49576473789686,
+        62.65681602457801,
+        55.33725199547096,
+        62.55055371284848,
+        60.892006731080876,
+        56.23847226629876,
+        52.38835994003003
+      ],
+      "scope": "Simple control for material amount only; slope and intercept refit in each LOO fold"
+    },
+    "pressure_drop_Pa": {
+      "loo_rmse": 0.5553043993207093,
+      "spearman": 0.5515151515151515,
+      "predictions": [
+        1.0426650890729772,
+        1.7678108801853287,
+        1.1420323523852047,
+        2.0835949960373825,
+        0.8668046411251199,
+        1.0940560883407802,
+        0.9132245108950737,
+        1.0147968355344625,
+        1.124225835935196,
+        1.1901041544077762
+      ],
+      "scope": "Simple control for material amount only; slope and intercept refit in each LOO fold"
+    }
+  },
+  "final_absolute_pressure_target_misses": [
+    4296,
+    11389
+  ],
+  "strict_pressure_sensitivity": {
+    "n": 8,
+    "excluded_pair_indices": [
+      4296,
+      11389
+    ],
+    "scope": "Additional diagnostic requiring the final absolute pressure residual <=1e-9. Primary sample uses the configured absolute OR relative stopping criterion plus physical stability checks. Different subsets are not interchangeable test sets.",
+    "models": {
+      "base_max_C": {
+        "n": 8,
+        "loo_mae": 8.123571796960052,
+        "loo_rmse": 9.534468930260278,
+        "fold_mean_rmse": 9.990355777849974,
+        "nearest_neighbor_rmse": 12.837990236498575,
+        "skill_vs_fold_mean": 0.0891830451290051,
+        "loo_R2": -0.18963847166823777,
+        "spearman": -0.5952380952380953,
+        "nominal_95pct_coverage": 0.75,
+        "mean_95pct_interval_width": 30.47954414058045,
+        "target_min": 41.76416378030001,
+        "target_max": 67.79978093440002,
+        "target_std": 8.741561305618728,
+        "length_bound_folds": 2,
+        "noise_bound_folds": 4
+      },
+      "pressure_drop_Pa": {
+        "n": 8,
+        "loo_mae": 0.15670763952398414,
+        "loo_rmse": 0.21738582588598931,
+        "fold_mean_rmse": 0.32051236459311466,
+        "nearest_neighbor_rmse": 0.31137954500292075,
+        "skill_vs_fold_mean": 0.5399840705642054,
+        "loo_R2": 0.39916286767569686,
+        "spearman": 0.38095238095238104,
+        "nominal_95pct_coverage": 0.875,
+        "mean_95pct_interval_width": 0.741665487314836,
+        "target_min": 0.7082654999976512,
+        "target_max": 1.5060691999970004,
+        "target_std": 0.2804483190189753,
+        "length_bound_folds": 0,
+        "noise_bound_folds": 8
+      }
+    }
+  },
+  "bo_cross_representation_top20_overlap": {
+    "latent128__latent_pca4": 0.0,
+    "latent128__physical4": 0.0
+  },
+  "boundary_advisory_pair_indices": [
+    1081,
+    922,
+    2699,
+    2347,
+    5105,
+    4296,
+    7820,
+    8243,
+    10495,
+    11389
+  ],
+  "analysis_source_sha256": {
+    "analyze_cfd_pilot.py": "335c8f3264eabd5554990fb9b82cfb8f3e0816518924ac2a06fa69f6d71468e0",
+    "pilot_gp.py": "6bf4019940171fca44cfd632594bb382a67b44f18992e3d28a701e54221dffef",
+    "prepare_cfd_pilot.py": "ddccdd3afd2dacb30b6051bf62da100013547c17f3da9f577e14069cc13e561c",
+    "write_cfd_pilot_report.py": "57fdecd0d3984a60730771824f964bd57aac9ed8e43c75ed7ba9c3126485d845",
+    "compare_cfd_pilot_flow.py": "dc687f51f00c4f9555b5bde65c53ee56dc42adcf20501325577a09d8b24d34a1"
+  }
+}

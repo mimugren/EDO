@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-05",
+  "old_case": "C:\\26\\EDO\\runs\\pipeline_verified_20261104_02",
+  "new_case": "C:\\26\\EDO\\runs\\pressure_fixed_20261105",
+  "old_pressure": {
+    "solver": "GAMG",
+    "last_initial_residual": 2.85432420916e-09,
+    "last_final_residual": 2.22724680026e-09,
+    "configured_absolute_tolerance": 1e-09,
+    "configured_relative_tolerance": 0.01,
+    "configured_max_iterations": 100,
+    "last_inner_iterations": 100,
+    "last_target_met": false,
+    "last_absolute_target_met": false,
+    "last_hit_iteration_cap": true,
+    "solves_missing_target": 1837,
+    "solves_total": 2000,
+    "all_targets_met": false,
+    "max_observed_inner_iterations": 100,
+    "solves_hitting_iteration_cap": 1837,
+    "last_200_solves_max_final_residual": 2.26944326179e-09,
+    "scope": "Inner pressure linear solves; does not establish overall nonlinear convergence."
+  },
+  "new_pressure": {
+    "solver": "PCG",
+    "last_initial_residual": 2.80162264968e-09,
+    "last_final_residual": 4.1607016701e-10,
+    "configured_absolute_tolerance": 1e-09,
+    "configured_relative_tolerance": 0.01,
+    "configured_max_iterations": 100,
+    "last_inner_iterations": 1,
+    "last_target_met": true,
+    "last_absolute_target_met": true,
+    "last_hit_iteration_cap": false,
+    "solves_missing_target": 0,
+    "solves_total": 2000,
+    "all_targets_met": true,
+    "max_observed_inner_iterations": 53,
+    "solves_hitting_iteration_cap": 0,
+    "last_200_solves_max_final_residual": 4.41454477505e-10,
+    "scope": "Inner pressure linear solves; does not establish overall nonlinear convergence."
+  },
+  "changed_generated_inputs": [
+    "system/fluid/fvSolution"
+  ],
+  "tolerance_and_relTol_and_maxIter_unchanged": true,
+  "metrics": {
+    "base_mean_C": {
+      "old": 57.1057276546,
+      "new": 57.105727655500004,
+      "difference": 9.000018508231733e-10
+    },
+    "base_max_C": {
+      "old": 57.7899543579,
+      "new": 57.78995435890005,
+      "difference": 1.0000462680181954e-09
+    },
+    "pressure_drop_Pa": {
+      "old": 0.5001561999961268,
+      "new": 0.5001561999961268,
+      "difference": 0.0
+    },
+    "relative_mass_imbalance": {
+      "old": 5.7024665203286615e-12,
+      "new": 2.7456150666372522e-12,
+      "difference": -2.9568514536914093e-12
+    },
+    "relative_advective_energy_difference": {
+      "old": 0.001217552227500048,
+      "new": 0.0012175524383332508,
+      "difference": 2.108332026757448e-10
+    },
+    "solver_elapsed_seconds": {
+      "old": 250.17153429996688,
+      "new": 62.35926360002486,
+      "difference": -187.81227069994202
+    }
+  },
+  "pipeline_checks_passed": 21,
+  "pipeline_checks_total": 21,
+  "status": "completed",
+  "regression_tests_passed": 11,
+  "diagnostics": "runs/pressure_diagnosis_20261105_300/comparison.json",
+  "diagnosis": "Case-specific GAMG+DIC residual stagnation; raising maxIter to 1000 did not remove it. PCG+DIC resolves it at unchanged tolerances and cap.",
+  "limits": "Does not establish the exact internal GAMG floating-point mechanism, universal solver superiority, mesh independence or experimental accuracy."
+}

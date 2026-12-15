@@ -1,0 +1,52 @@
+{
+  "dataset": {
+    "seed": 20261110,
+    "resolution": 64,
+    "samples_per_family": 2000,
+    "families": [
+      "parallel_ribs",
+      "curved_ribs",
+      "branching_ribs",
+      "radial_fins",
+      "graded_pin_field",
+      "warped_lattice"
+    ],
+    "train_fraction": 0.8,
+    "validation_fraction": 0.1,
+    "height_semantics": "0=no additional height above the base; 1=normalized maximum height; base excluded",
+    "physical_max_height": null,
+    "generator": "structured_shared_fields_v1"
+  },
+  "training": {
+    "seed": 2609,
+    "device": "cpu",
+    "threads": 4,
+    "latent_dim": 128,
+    "batch_size": 128,
+    "max_epochs": 100,
+    "patience": 18,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "gradient_loss_weight": 0.05
+  },
+  "application": {
+    "height_gate": 0.05,
+    "gate_rule": "values strictly below threshold become zero; other heights remain unchanged"
+  },
+  "deblur": {
+    "channels": 8,
+    "epochs": 60,
+    "warmup_epochs": 8,
+    "patience": 16,
+    "refiner_lr": 0.001,
+    "ae_lr": 0.0002,
+    "mse_weight": 1.0,
+    "gradient_weight": 0.3,
+    "mask_loss": {
+      "threshold": 0.05,
+      "temperature": 0.01,
+      "bce_weight": 0.01,
+      "dice_weight": 0.05
+    }
+  }
+}

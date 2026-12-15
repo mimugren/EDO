@@ -1,0 +1,11 @@
+{
+  "tests_passed": 6,
+  "legacy_checkpoint_reload_passed": true,
+  "new_checkpoint_reload_max_abs_difference": 1.6093254089355469e-06,
+  "reload_tolerance": 1e-05,
+  "gate_exact_match": true,
+  "latent_shape": [
+    12000,
+    128
+  ]
+}

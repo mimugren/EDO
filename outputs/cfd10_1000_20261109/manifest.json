@@ -1,0 +1,231 @@
+{
+  "batch": "cfd10_1000_20261109",
+  "created_utc": "2026-11-09T11:50:04.171259+00:00",
+  "status": "selected_before_new_CFD_outcomes",
+  "selection": "Within each family, closest point to unlabeled test-family latent centroid; for four two-sample families add farthest latent point. Exclude previously computed pair 2110. No new CFD outcome used.",
+  "family_counts": {
+    "parallel_ribs": 2,
+    "curved_ribs": 2,
+    "branching_ribs": 2,
+    "radial_fins": 1,
+    "graded_pin_field": 1,
+    "warped_lattice": 2
+  },
+  "iterations": 1000,
+  "maximum_concurrent_cases": 2,
+  "solver_mode": "CPU serial per case",
+  "primary_target": "base_max_C",
+  "secondary_target": "pressure_drop_Pa",
+  "pairs": "C:\\26\\EDO\\outputs\\heightmap_structured_20261109\\pairs",
+  "candidates": [
+    {
+      "sequence": 1,
+      "pair_index": 1081,
+      "family": "parallel_ribs",
+      "run_name": "cfd10_1000_20261109_01_p1081",
+      "config": "C:\\26\\EDO\\outputs\\cfd10_1000_20261109\\configs\\cfd10_1000_20261109_01_p1081.json",
+      "meshed_shape_sha256": "94fc040c78faa3e70611e79e55ea8d09f509569409a350ae70349965befdb31d",
+      "z_sha256": "eae0a2d13e00b94dd31f5eefae7b1f7339bdf279f015b4ae82aee82380b00fb5",
+      "decoder_shape_sha256": "39186a15dbcfbbfd48cea1b3dd08a3b3c78700437b9562f28033bfb4f1b8be6c",
+      "descriptors": {
+        "fin_volume_mm3": 399.755859375,
+        "fluid_solid_area_mm2": 2068.125,
+        "max_extra_height_mm": 4.5,
+        "frontal_projected_area_mm2": 52.5,
+        "occupied_fraction": 0.258544921875,
+        "vertical_side_area_mm2": 868.125
+      }
+    },
+    {
+      "sequence": 2,
+      "pair_index": 922,
+      "family": "parallel_ribs",
+      "run_name": "cfd10_1000_20261109_02_p922",
+      "config": "C:\\26\\EDO\\outputs\\cfd10_1000_20261109\\configs\\cfd10_1000_20261109_02_p922.json",
+      "meshed_shape_sha256": "a563157c2349336d7c758eeb740cab7ac31a013a38b6d54a5e8765daf4d6f26b",
+      "z_sha256": "6a4d5ec9db025d7699dba244158780a54c93dc0d3a70ae617a2d0506709031b3",
+      "decoder_shape_sha256": "6dabbdfaf86a3bfc8ff024713df0d46f21883cd4a34dc4c0d8ee3367999f53fe",
+      "descriptors": {
+        "fin_volume_mm3": 1093.408203125,
+        "fluid_solid_area_mm2": 3219.375,
+        "max_extra_height_mm": 9.5,
+        "frontal_projected_area_mm2": 86.25,
+        "occupied_fraction": 0.334228515625,
+        "vertical_side_area_mm2": 2019.375
+      }
+    },
+    {
+      "sequence": 3,
+      "pair_index": 2699,
+      "family": "curved_ribs",
+      "run_name": "cfd10_1000_20261109_03_p2699",
+      "config": "C:\\26\\EDO\\outputs\\cfd10_1000_20261109\\configs\\cfd10_1000_20261109_03_p2699.json",
+      "meshed_shape_sha256": "6e4022933e673f7484de769edbc79c01198fac13f6236eb2d66ed01c5c7f2dd2",
+      "z_sha256": "23e51143f41c471569036a3019ca8cb6b0550dd4d0251b47991cef3501ad37ee",
+      "decoder_shape_sha256": "55d6577f7272a48c3fe18f1b459c7bd531e5c9ee8ecb61e712b542388ef42996",
+      "descriptors": {
+        "fin_volume_mm3": 512.01171875,
+        "fluid_solid_area_mm2": 2078.125,
+        "max_extra_height_mm": 5.0,
+        "frontal_projected_area_mm2": 74.21875,
+        "occupied_fraction": 0.299560546875,
+        "vertical_side_area_mm2": 878.125
+      }
+    },
+    {
+      "sequence": 4,
+      "pair_index": 2347,
+      "family": "curved_ribs",
+      "run_name": "cfd10_1000_20261109_04_p2347",
+      "config": "C:\\26\\EDO\\outputs\\cfd10_1000_20261109\\configs\\cfd10_1000_20261109_04_p2347.json",
+      "meshed_shape_sha256": "2bcbbbcd1fe332925c4a5ca5c2b72e257fe2641876a2ac1dcd860004e334645e",
+      "z_sha256": "49065a79697b9e569b9938e6fe13817e16fcd7688abdef52fb9061ddaea4b37b",
+      "decoder_shape_sha256": "0ac272a3871f97c809d242462d01260ec8c6e5eb834583a523d4eb8e85db6231",
+      "descriptors": {
+        "fin_volume_mm3": 1158.056640625,
+        "fluid_solid_area_mm2": 2503.125,
+        "max_extra_height_mm": 9.0,
+        "frontal_projected_area_mm2": 112.1875,
+        "occupied_fraction": 0.367919921875,
+        "vertical_side_area_mm2": 1303.125
+      }
+    },
+    {
+      "sequence": 5,
+      "pair_index": 5105,
+      "family": "branching_ribs",
+      "run_name": "cfd10_1000_20261109_05_p5105",
+      "config": "C:\\26\\EDO\\outputs\\cfd10_1000_20261109\\configs\\cfd10_1000_20261109_05_p5105.json",
+      "meshed_shape_sha256": "dcf1294585d69246f76142f4237def21cada7d789eff7484ead67d8634fafe4b",
+      "z_sha256": "e9db8b0609c4381a971631cd118713d72528221431cece43193d6b45f84a346b",
+      "decoder_shape_sha256": "078518a201d37fc2cbc3b4c8b2c1245f3b4440172a88efab14181b2c80bfc94e",
+      "descriptors": {
+        "fin_volume_mm3": 264.892578125,
+        "fluid_solid_area_mm2": 1877.8125,
+        "max_extra_height_mm": 5.0,
+        "frontal_projected_area_mm2": 77.03125,
+        "occupied_fraction": 0.14892578125,
+        "vertical_side_area_mm2": 677.8125
+      }
+    },
+    {
+      "sequence": 6,
+      "pair_index": 4296,
+      "family": "branching_ribs",
+      "run_name": "cfd10_1000_20261109_06_p4296",
+      "config": "C:\\26\\EDO\\outputs\\cfd10_1000_20261109\\configs\\cfd10_1000_20261109_06_p4296.json",
+      "meshed_shape_sha256": "da617768ceb08e80e96038db8f235e6ff6443212f8ee7c95e1649585b31b3438",
+      "z_sha256": "b94faa619c2f3fe58f4505b94023512af2369de458a1ab2ff609685f627c8509",
+      "decoder_shape_sha256": "a3bd25f6ee8c24644f231dd582441bd00430cd7673b0854f533d9df48d5bd50d",
+      "descriptors": {
+        "fin_volume_mm3": 608.984375,
+        "fluid_solid_area_mm2": 2674.375,
+        "max_extra_height_mm": 9.5,
+        "frontal_projected_area_mm2": 151.40625,
+        "occupied_fraction": 0.18359375,
+        "vertical_side_area_mm2": 1474.375
+      }
+    },
+    {
+      "sequence": 7,
+      "pair_index": 7820,
+      "family": "radial_fins",
+      "run_name": "cfd10_1000_20261109_07_p7820",
+      "config": "C:\\26\\EDO\\outputs\\cfd10_1000_20261109\\configs\\cfd10_1000_20261109_07_p7820.json",
+      "meshed_shape_sha256": "392f5bf9dcacc373f47145f5228400e83b480d9ab5250ae1afcf279d667f2107",
+      "z_sha256": "886aab82c4b9175e68b81d980ff62b424ceafc8be7e31ba3351f99a4efef86a9",
+      "decoder_shape_sha256": "3039b85a9e4aa788d6650d3d1d32522c59ca65e59a8e9901ef2af8efe15a3c0f",
+      "descriptors": {
+        "fin_volume_mm3": 287.40234375,
+        "fluid_solid_area_mm2": 1973.4375,
+        "max_extra_height_mm": 4.5,
+        "frontal_projected_area_mm2": 73.4375,
+        "occupied_fraction": 0.171630859375,
+        "vertical_side_area_mm2": 773.4375
+      }
+    },
+    {
+      "sequence": 8,
+      "pair_index": 8243,
+      "family": "graded_pin_field",
+      "run_name": "cfd10_1000_20261109_08_p8243",
+      "config": "C:\\26\\EDO\\outputs\\cfd10_1000_20261109\\configs\\cfd10_1000_20261109_08_p8243.json",
+      "meshed_shape_sha256": "c9d033975d679b73c3673d1ee2a95a567c2d1325834b86412b67bf8433b88abd",
+      "z_sha256": "86c9559984839b10ccd71fe5ee91a7bd53ec02c22fb313188eb6385a7e7cb650",
+      "decoder_shape_sha256": "430b03740c5d378d6d4eda21b7199a24be790099fccb53d9610dca1f23c009fe",
+      "descriptors": {
+        "fin_volume_mm3": 370.01953125,
+        "fluid_solid_area_mm2": 1868.75,
+        "max_extra_height_mm": 4.5,
+        "frontal_projected_area_mm2": 47.8125,
+        "occupied_fraction": 0.236083984375,
+        "vertical_side_area_mm2": 668.75
+      }
+    },
+    {
+      "sequence": 9,
+      "pair_index": 10495,
+      "family": "warped_lattice",
+      "run_name": "cfd10_1000_20261109_09_p10495",
+      "config": "C:\\26\\EDO\\outputs\\cfd10_1000_20261109\\configs\\cfd10_1000_20261109_09_p10495.json",
+      "meshed_shape_sha256": "6a5575b5e460e967a442518bed503d6eae24922e03a4162c6fda6840e00b7360",
+      "z_sha256": "0f6d4bcb74ca7c688b1a9c2be2be0fbc510a6231dac2501908e7fcef391844e6",
+      "decoder_shape_sha256": "ef2b8623f4049bea0eb309b4614951a713cdd64c322809c8cdcebcacd46a2bd5",
+      "descriptors": {
+        "fin_volume_mm3": 500.390625,
+        "fluid_solid_area_mm2": 2515.9375,
+        "max_extra_height_mm": 4.5,
+        "frontal_projected_area_mm2": 71.875,
+        "occupied_fraction": 0.311767578125,
+        "vertical_side_area_mm2": 1315.9375
+      }
+    },
+    {
+      "sequence": 10,
+      "pair_index": 11389,
+      "family": "warped_lattice",
+      "run_name": "cfd10_1000_20261109_10_p11389",
+      "config": "C:\\26\\EDO\\outputs\\cfd10_1000_20261109\\configs\\cfd10_1000_20261109_10_p11389.json",
+      "meshed_shape_sha256": "65f91108946e548769b154f1395eaa5510b4242db8141fbcc53901adfa131c10",
+      "z_sha256": "dc01b4e51f21495c0c07c90846ab1d2cb4f00d5b73818cf653cb1352cbe01ae9",
+      "decoder_shape_sha256": "2122ee8b054c9880d498d90ad71a62f8b3b4a9379035235146a9e748e5f2a26f",
+      "descriptors": {
+        "fin_volume_mm3": 717.3828125,
+        "fluid_solid_area_mm2": 3093.4375,
+        "max_extra_height_mm": 9.0,
+        "frontal_projected_area_mm2": 153.75,
+        "occupied_fraction": 0.239013671875,
+        "vertical_side_area_mm2": 1893.4375
+      }
+    }
+  ],
+  "diversity": {
+    "families": 6,
+    "unique_meshed_shapes": 10,
+    "mask_iou_pairwise_min_median_max": [
+      0.06266846361185983,
+      0.21029572836801752,
+      0.486950986632718
+    ],
+    "height_rms_mm_pairwise_min_median_max": [
+      1.7606920858269768,
+      3.5730381417639525,
+      5.021894203059116
+    ],
+    "latent_rms_pairwise_min_median_max": [
+      0.6708304519903135,
+      1.581651330865948,
+      2.2523741131890636
+    ]
+  },
+  "surrogate_protocol": {
+    "primary": "128D latent isotropic Matern GP",
+    "diagnostics": [
+      "unlabeled-pool PCA4 latent GP",
+      "4 physical geometry descriptor GP"
+    ],
+    "validation": "Leave-one-out with target normalization and hyperparameter fitting repeated within each training fold; compare with training-fold mean and nearest-neighbor predictions.",
+    "eligibility": "All numerical convergence checks plus solved geometry match. Record boundary-contact advisories separately.",
+    "BO": "Rank unevaluated frozen decoder candidates using expected improvement; no extra CFD or validated improvement claimed."
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "status": "completed_with_warnings",
+  "started_utc": "2026-11-09T09:28:35.323309+00:00",
+  "case": "C:\\26\\EDO\\runs\\decoded_2110_cfd_20261109",
+  "output": "C:\\26\\EDO\\outputs\\decoded_2110_cfd_20261109",
+  "config": {
+    "schema_version": 1,
+    "pairs": "outputs/heightmap_structured_20261109/pairs",
+    "pair_index": 2110,
+    "footprint_origin_mm": [
+      10.0,
+      0.0
+    ],
+    "footprint_size_mm": [
+      20.0,
+      20.0
+    ],
+    "maximum_extra_height_mm": 10.0,
+    "vertical_cell_mm": 0.5,
+    "upstream_cells": 10,
+    "downstream_cells": 30,
+    "iterations": 2000,
+    "pressure_max_iterations": 1000,
+    "step_timeout_seconds": 7200,
+    "require_pressure_target": true
+  },
+  "stages": [
+    {
+      "name": "preflight",
+      "status": "completed",
+      "started_utc": "2026-11-09T09:28:35.332803+00:00",
+      "finished_utc": "2026-11-09T09:28:36.930882+00:00",
+      "elapsed_seconds": 1.5969628999009728
+    },
+    {
+      "name": "generate_decoded_geometry",
+      "status": "completed",
+      "started_utc": "2026-11-09T09:28:36.931926+00:00",
+      "finished_utc": "2026-11-09T09:28:36.979787+00:00",
+      "elapsed_seconds": 0.04696659999899566
+    },
+    {
+      "name": "blockMesh",
+      "status": "completed",
+      "started_utc": "2026-11-09T09:28:36.980491+00:00",
+      "finished_utc": "2026-11-09T09:28:39.062627+00:00",
+      "elapsed_seconds": 2.081436099950224
+    },
+    {
+      "name": "unified_cell_centres",
+      "status": "completed",
+      "started_utc": "2026-11-09T09:28:39.063918+00:00",
+      "finished_utc": "2026-11-09T09:28:41.407500+00:00",
+      "elapsed_seconds": 2.3425919000292197
+    },
+    {
+      "name": "assign_regions_from_heightmap",
+      "status": "completed",
+      "started_utc": "2026-11-09T09:28:41.408402+00:00",
+      "finished_utc": "2026-11-09T09:28:41.734430+00:00",
+      "elapsed_seconds": 0.32524729997385293
+    },
+    {
+      "name": "splitMeshRegions",
+      "status": "completed",
+      "started_utc": "2026-11-09T09:28:41.735241+00:00",
+      "finished_utc": "2026-11-09T09:28:47.288837+00:00",
+      "elapsed_seconds": 5.552919599926099
+    },
+    {
+      "name": "checkMesh_fluid",
+      "status": "completed",
+      "started_utc": "2026-11-09T09:28:47.290094+00:00",
+      "finished_utc": "2026-11-09T09:28:48.549264+00:00",
+      "elapsed_seconds": 1.2583960999036208
+    },
+    {
+      "name": "checkMesh_solid",
+      "status": "completed",
+      "started_utc": "2026-11-09T09:28:48.550776+00:00",
+      "finished_utc": "2026-11-09T09:28:48.850689+00:00",
+      "elapsed_seconds": 0.29913860000669956
+    },
+    {
+      "name": "solve",
+      "status": "completed",
+      "started_utc": "2026-11-09T09:28:48.962042+00:00",
+      "finished_utc": "2026-11-09T09:47:07.251748+00:00",
+      "elapsed_seconds": 1098.2888680999167
+    },
+    {
+      "name": "cell_centres_fluid",
+      "status": "completed",
+      "started_utc": "2026-11-09T09:47:07.252583+00:00",
+      "finished_utc": "2026-11-09T09:47:09.334569+00:00",
+      "elapsed_seconds": 2.081037399941124
+    },
+    {
+      "name": "cell_centres_solid",
+      "status": "completed",
+      "started_utc": "2026-11-09T09:47:09.335650+00:00",
+      "finished_utc": "2026-11-09T09:47:09.834636+00:00",
+      "elapsed_seconds": 0.49829240003600717
+    },
+    {
+      "name": "summarize_and_validate",
+      "status": "completed",
+      "started_utc": "2026-11-09T09:47:09.835511+00:00",
+      "finished_utc": "2026-11-09T09:47:12.607914+00:00",
+      "elapsed_seconds": 2.7716259999433532
+    }
+  ],
+  "execution_mode": "CPU serial",
+  "python": "C:\\26\\EDO\\.venv\\Scripts\\python.exe",
+  "runtime_hashes": {
+    "blockMesh.exe": "fc440680bd289e37b2934b0d04c16fe13201166ccef05e239f8cd73ae856ec9d",
+    "postProcess.exe": "de81d5b554b6bec776dfe36ecd5da936bbce970805fd0feade374ade5938dfc9",
+    "splitMeshRegions.exe": "d68691bb7b1c0a7ec853186a89b8ea8f7d58a7e427c2ded2c73f69a300aca11f",
+    "checkMesh.exe": "fffeee89f32abbb6c5f81207004003d0fdb95485e501bccf3d2c19dff691b30e",
+    "chtMultiRegionSimpleFoam.exe": "f02404ef99ba4619a146abab17b3d0723be362cd2f8a462c56c539929ccbec5a",
+    "libPstream.dll": "5e9e24016df0ca1de1a2b8b78979e088cda46406a2f084a0777c59778614605d"
+  },
+  "summary": "C:\\26\\EDO\\outputs\\decoded_2110_cfd_20261109\\summary.json",
+  "finished_utc": "2026-11-09T09:47:12.609123+00:00"
+}

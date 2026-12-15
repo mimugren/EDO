@@ -1,0 +1,302 @@
+{
+  "rows": [
+    {
+      "id": "alpha_lpd19_10",
+      "kind": "benchmark",
+      "family": "alpha_external_cad",
+      "index": 0,
+      "fin_height_mm": 8,
+      "fin_volume_mm3": 371.875,
+      "cad_fin_volume_mm3": 372.47808062719685,
+      "raster_area_error_pct": -0.1619103669620925,
+      "raster_solid_iou": 0.7477286406236565,
+      "source_fin_count": 10,
+      "source_cad_bbox_mm": [
+        [
+          -9.5000001,
+          -1e-07,
+          -9.5000001
+        ],
+        [
+          9.5000001,
+          10.0000001,
+          9.5000001
+        ]
+      ],
+      "cad_streamwise_axis": "cad_x",
+      "resolution": 64,
+      "source_cad": "outputs\\vae_external_benchmarks_20261209\\sources\\lpd19-10stp.step",
+      "source_archive": "https://www.alphanovatech.com/dxf/lpd19-10stp.zip",
+      "source_archive_sha256": "df6d5f691421853c61118ba09af331684dcb4ed5defed10b4433855b0c02ca9f",
+      "geometry_sha256": "e2f259be8f5a7123e8a72302d02d5b963db7260f9581fce25a51230ffa746676",
+      "datasheet": "https://www.alphanovatech.com/dxf/LPD.pdf#page=4"
+    },
+    {
+      "id": "alpha_lpd19_12",
+      "kind": "benchmark",
+      "family": "alpha_external_cad",
+      "index": 1,
+      "fin_height_mm": 10,
+      "fin_volume_mm3": 480.46875,
+      "cad_fin_volume_mm3": 487.1212961348238,
+      "raster_area_error_pct": -1.3656857517029053,
+      "raster_solid_iou": 0.7537618942243859,
+      "source_fin_count": 10,
+      "source_cad_bbox_mm": [
+        [
+          -9.500000100000024,
+          -9.500000100000024,
+          -1e-07
+        ],
+        [
+          9.500000100000024,
+          9.500000100000024,
+          12.0000001
+        ]
+      ],
+      "cad_streamwise_axis": "cad_x",
+      "resolution": 64,
+      "source_cad": "outputs\\vae_external_benchmarks_20261209\\sources\\lpd19-12stp.step",
+      "source_archive": "https://www.alphanovatech.com/dxf/lpd19-12stp.zip",
+      "source_archive_sha256": "4764ab21e103ee4c0a8cac9ddf4b2cbb20442af9ca9e660e137d60b28c20d38a",
+      "geometry_sha256": "037e4789471b01cda99337fc103ab2b4d534c5a81b97a1dbe7631603d7f108b4",
+      "datasheet": "https://www.alphanovatech.com/dxf/LPD.pdf#page=4"
+    },
+    {
+      "id": "alpha_ub19_10",
+      "kind": "benchmark",
+      "family": "alpha_external_cad",
+      "index": 2,
+      "fin_height_mm": 8,
+      "fin_volume_mm3": 593.75,
+      "cad_fin_volume_mm3": 574.6627986403689,
+      "raster_area_error_pct": 3.3214611081125556,
+      "raster_solid_iou": 0.7179832355105631,
+      "source_fin_count": 18,
+      "source_cad_bbox_mm": [
+        [
+          -9.5000001,
+          -1e-07,
+          -9.5000001
+        ],
+        [
+          9.5000001,
+          10.0000001,
+          9.5000001
+        ]
+      ],
+      "cad_streamwise_axis": "cad_x",
+      "resolution": 64,
+      "source_cad": "outputs\\vae_external_benchmarks_20261209\\sources\\ub19-10stp.step",
+      "source_archive": "https://www.alphanovatech.com/dxf/ub19-10stp.zip",
+      "source_archive_sha256": "f2eecff8b30b98ca00f88c2320a94ef6013d11cfbd7bae983df84e6d30ee9dd0",
+      "geometry_sha256": "694c064f7a1ec4b6f709aededeae2ac9bade655174c0a9fbfd3d035b61e36fe8",
+      "datasheet": "https://www.alphanovatech.com/dxf/UB.pdf#page=5"
+    },
+    {
+      "id": "alpha_ub19_12",
+      "kind": "benchmark",
+      "family": "alpha_external_cad",
+      "index": 3,
+      "fin_height_mm": 10,
+      "fin_volume_mm3": 742.1875,
+      "cad_fin_volume_mm3": 718.493896952923,
+      "raster_area_error_pct": 3.297676312569897,
+      "raster_solid_iou": 0.7178645132346344,
+      "source_fin_count": 18,
+      "source_cad_bbox_mm": [
+        [
+          -9.500000100000024,
+          -9.500000100000024,
+          -1e-07
+        ],
+        [
+          9.500000100000024,
+          9.500000100000024,
+          12.0000001
+        ]
+      ],
+      "cad_streamwise_axis": "cad_x",
+      "resolution": 64,
+      "source_cad": "outputs\\vae_external_benchmarks_20261209\\sources\\ub19-12stp.step",
+      "source_archive": "https://www.alphanovatech.com/dxf/ub19-12stp.zip",
+      "source_archive_sha256": "cd930f095f6d94e1236d4d45f3698d0782b0c8878d7d577713654d8525064fff",
+      "geometry_sha256": "b01863c63c0b3dcfcdee9cae434b3efbdc95e78cc265bcc1fc45956570e3e531",
+      "datasheet": "https://www.alphanovatech.com/dxf/UB.pdf#page=5"
+    },
+    {
+      "id": "g02c14",
+      "kind": "vae",
+      "row": 2,
+      "column": 14,
+      "z0": 0.4537622034549713,
+      "z1": -1.4395314455032349,
+      "index": 4,
+      "fin_volume_mm3": 345.21484375,
+      "height_max_mm": 6,
+      "footprint_fraction": 0.384765625,
+      "geometry_sha256": "97aaa72330702f303425975c9606016d8453707998b16d924bbfba7285869ba1",
+      "native_fin_volume_mm3": 300.48828125,
+      "selection_reasons": [
+        "lowest coarse pressure loss"
+      ],
+      "coarse_fin_volume_mm3": 307.8125,
+      "resolution": 64,
+      "coarse_base_max_C": 62.39055813030001,
+      "coarse_pressure_drop_Pa": 0.6305978000018513
+    },
+    {
+      "id": "g02c20",
+      "kind": "vae",
+      "row": 2,
+      "column": 20,
+      "z0": 1.9599640369415283,
+      "z1": -1.4395314455032349,
+      "index": 5,
+      "fin_volume_mm3": 481.640625,
+      "height_max_mm": 6,
+      "footprint_fraction": 0.470703125,
+      "geometry_sha256": "12e01e131d3768e5da39cbbe6b1a92acf763ef1d71962b3ee645ecd50a4bc47f",
+      "native_fin_volume_mm3": 429.931640625,
+      "selection_reasons": [
+        "lowest coarse Tmax at pressure cap 0.75 Pa"
+      ],
+      "coarse_fin_volume_mm3": 441.40625,
+      "resolution": 64,
+      "coarse_base_max_C": 58.483117289600045,
+      "coarse_pressure_drop_Pa": 0.6973530999966897
+    },
+    {
+      "id": "g03c14",
+      "kind": "vae",
+      "row": 3,
+      "column": 14,
+      "z0": 0.4537622034549713,
+      "z1": -1.1503493785858154,
+      "index": 6,
+      "fin_volume_mm3": 566.89453125,
+      "height_max_mm": 7,
+      "footprint_fraction": 0.4921875,
+      "geometry_sha256": "f6a6822b5f8f737f6724d80c5798d4f9675b729be13489b313757a51871378e2",
+      "native_fin_volume_mm3": 516.064453125,
+      "selection_reasons": [
+        "lowest coarse Tmax at pressure cap 0.9 Pa"
+      ],
+      "coarse_fin_volume_mm3": 521.09375,
+      "resolution": 64,
+      "coarse_base_max_C": 55.72896255440003,
+      "coarse_pressure_drop_Pa": 0.8577186000038637
+    },
+    {
+      "id": "g12c19",
+      "kind": "vae",
+      "row": 12,
+      "column": 19,
+      "z0": 1.4395314455032349,
+      "z1": 0.189118430018425,
+      "index": 7,
+      "fin_volume_mm3": 402.44140625,
+      "height_max_mm": 8,
+      "footprint_fraction": 0.3984375,
+      "geometry_sha256": "a895978cd066a9b546a39a149f3e789c706656a8d1ce9fa600442b8c00e2b1e8",
+      "native_fin_volume_mm3": 359.08203125,
+      "selection_reasons": [
+        "lowest coarse Tmax within 5% of native volume of alpha_lpd19_10"
+      ],
+      "coarse_fin_volume_mm3": 365.234375,
+      "resolution": 64,
+      "coarse_base_max_C": 58.08439596530002,
+      "coarse_pressure_drop_Pa": 0.7700112000020454
+    },
+    {
+      "id": "g14c08",
+      "kind": "vae",
+      "row": 14,
+      "column": 8,
+      "z0": -0.3186393678188324,
+      "z1": 0.4537622034549713,
+      "index": 8,
+      "fin_volume_mm3": 613.8671875,
+      "height_max_mm": 9,
+      "footprint_fraction": 0.47265625,
+      "geometry_sha256": "3b25eb67e54b3cac4d2a6203d63d0bbfe06c0784719f9cc02354ac16418bf418",
+      "native_fin_volume_mm3": 564.697265625,
+      "selection_reasons": [
+        "lowest coarse Tmax at pressure cap 1.05 Pa",
+        "lowest coarse Tmax within 5% of native volume of alpha_ub19_10"
+      ],
+      "coarse_fin_volume_mm3": 575.78125,
+      "resolution": 64,
+      "coarse_base_max_C": 54.07296382300001,
+      "coarse_pressure_drop_Pa": 0.9181922999996459
+    },
+    {
+      "id": "g18c07",
+      "kind": "vae",
+      "row": 18,
+      "column": 7,
+      "z0": -0.4537622034549713,
+      "z1": 1.1503493785858154,
+      "index": 9,
+      "fin_volume_mm3": 707.6171875,
+      "height_max_mm": 9,
+      "footprint_fraction": 0.46875,
+      "geometry_sha256": "5f963d132ab2ea69f865dc3475d141d53e7de9050e9c72d6b5f21f0363fd0c56",
+      "native_fin_volume_mm3": 662.158203125,
+      "selection_reasons": [
+        "lowest coarse Tmax at pressure cap 1.2 Pa",
+        "lowest coarse Tmax at pressure cap inf Pa"
+      ],
+      "coarse_fin_volume_mm3": 673.046875,
+      "resolution": 64,
+      "coarse_base_max_C": 53.03470345390002,
+      "coarse_pressure_drop_Pa": 1.1099800999945728
+    },
+    {
+      "id": "g19c02",
+      "kind": "vae",
+      "row": 19,
+      "column": 2,
+      "z0": -1.4395314455032349,
+      "z1": 1.4395314455032349,
+      "index": 10,
+      "fin_volume_mm3": 508.0078125,
+      "height_max_mm": 7,
+      "footprint_fraction": 0.4013671875,
+      "geometry_sha256": "4f5f81b56a8d71cf1627600c295dc40379bfb8969ec84bd5c72c58af37315363",
+      "native_fin_volume_mm3": 464.55078125,
+      "selection_reasons": [
+        "lowest coarse Tmax within 5% of native volume of alpha_lpd19_12"
+      ],
+      "coarse_fin_volume_mm3": 470.3125,
+      "resolution": 64,
+      "coarse_base_max_C": 55.71515927230001,
+      "coarse_pressure_drop_Pa": 0.9264156999997795
+    },
+    {
+      "id": "g20c20",
+      "kind": "vae",
+      "row": 20,
+      "column": 20,
+      "z0": 1.9599640369415283,
+      "z1": 1.9599640369415283,
+      "index": 11,
+      "fin_volume_mm3": 758.3984375,
+      "height_max_mm": 8,
+      "footprint_fraction": 0.5419921875,
+      "geometry_sha256": "97069b0e6d6aa3b23c7cd86614dc3c5ad8a70b12e9a4de05228e3492694cf0fe",
+      "native_fin_volume_mm3": 701.220703125,
+      "selection_reasons": [
+        "lowest coarse Tmax within 5% of native volume of alpha_ub19_12"
+      ],
+      "coarse_fin_volume_mm3": 707.03125,
+      "resolution": 64,
+      "coarse_base_max_C": 53.64261959740003,
+      "coarse_pressure_drop_Pa": 1.1168799000006402
+    }
+  ],
+  "input_batches": [
+    "outputs\\vae_external_cfd64_20261209",
+    "outputs\\vae_fine_shortlist64_20261209"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\26\\EDO\\.tools\\OpenFOAM-v2606\\msys64\\home\\ofuser\\OpenFOAM\\OpenFOAM-v2606\\platforms\\win64MingwDPInt32Opt\\bin\\chtMultiRegionSimpleFoam.exe",
+    "-help"
+  ],
+  "case": null,
+  "started_utc": "2026-11-02T09:44:00.958948+00:00",
+  "parallel": false,
+  "solver_source_modified": false,
+  "exit_code": 0,
+  "elapsed_seconds": 0.05221150000579655,
+  "finished_utc": "2026-11-02T09:44:01.011161+00:00"
+}

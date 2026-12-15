@@ -1,0 +1,3 @@
+# Postprocessing only; OpenFOAM is installed separately.
+numpy==2.3.4
+matplotlib==3.10.7

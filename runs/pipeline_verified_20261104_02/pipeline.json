@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "status": "completed_with_warnings",
+  "started_utc": "2026-11-04T11:16:39.740947+00:00",
+  "case": "C:\\26\\EDO\\runs\\pipeline_verified_20261104_02",
+  "output": "C:\\26\\EDO\\outputs\\pipeline_verified_20261104_02",
+  "config": {
+    "schema_version": 1,
+    "refine": 1,
+    "iterations": 2000,
+    "step_timeout_seconds": 3600,
+    "require_pressure_target": false
+  },
+  "python": "C:\\26\\EDO\\.venv\\Scripts\\python.exe",
+  "python_version": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "execution_mode": "CPU serial",
+  "stages": [
+    {
+      "name": "preflight",
+      "status": "completed",
+      "started_utc": "2026-11-04T11:16:39.742522+00:00",
+      "finished_utc": "2026-11-04T11:16:41.141504+00:00",
+      "elapsed_seconds": 1.398362600011751
+    },
+    {
+      "name": "generate_inputs",
+      "status": "completed",
+      "started_utc": "2026-11-04T11:16:41.142446+00:00",
+      "finished_utc": "2026-11-04T11:16:41.192341+00:00",
+      "elapsed_seconds": 0.04921569995349273
+    },
+    {
+      "name": "blockMesh",
+      "status": "completed",
+      "started_utc": "2026-11-04T11:16:41.193118+00:00",
+      "finished_utc": "2026-11-04T11:16:41.440672+00:00",
+      "elapsed_seconds": 0.24688649998279288
+    },
+    {
+      "name": "splitMeshRegions",
+      "status": "completed",
+      "started_utc": "2026-11-04T11:16:41.441529+00:00",
+      "finished_utc": "2026-11-04T11:16:41.805536+00:00",
+      "elapsed_seconds": 0.3632886999985203
+    },
+    {
+      "name": "checkMesh_fluid",
+      "status": "completed",
+      "started_utc": "2026-11-04T11:16:41.806421+00:00",
+      "finished_utc": "2026-11-04T11:16:41.990935+00:00",
+      "elapsed_seconds": 0.1838999999454245
+    },
+    {
+      "name": "checkMesh_solid",
+      "status": "completed",
+      "started_utc": "2026-11-04T11:16:41.991767+00:00",
+      "finished_utc": "2026-11-04T11:16:42.075858+00:00",
+      "elapsed_seconds": 0.08330749999731779
+    },
+    {
+      "name": "solve",
+      "status": "completed",
+      "started_utc": "2026-11-04T11:16:42.076850+00:00",
+      "finished_utc": "2026-11-04T11:20:52.249868+00:00",
+      "elapsed_seconds": 250.17238579998957
+    },
+    {
+      "name": "cell_centres_fluid",
+      "status": "completed",
+      "started_utc": "2026-11-04T11:20:52.250772+00:00",
+      "finished_utc": "2026-11-04T11:20:52.548384+00:00",
+      "elapsed_seconds": 0.29690100002335384
+    },
+    {
+      "name": "cell_centres_solid",
+      "status": "completed",
+      "started_utc": "2026-11-04T11:20:52.549342+00:00",
+      "finished_utc": "2026-11-04T11:20:52.685478+00:00",
+      "elapsed_seconds": 0.13540830003330484
+    },
+    {
+      "name": "summarize_and_validate",
+      "status": "completed",
+      "started_utc": "2026-11-04T11:20:52.686610+00:00",
+      "finished_utc": "2026-11-04T11:20:53.715654+00:00",
+      "elapsed_seconds": 1.028130799997598
+    }
+  ],
+  "mesh_only": false,
+  "packages": {
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.68.0",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.10.7",
+    "numpy": "2.3.4",
+    "packaging": "26.3",
+    "pillow": "13.0.0",
+    "pip": "25.2",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "4.0.0",
+    "tzdata": "2026.6"
+  },
+  "runtime_hashes": {
+    "blockMesh.exe": "fc440680bd289e37b2934b0d04c16fe13201166ccef05e239f8cd73ae856ec9d",
+    "splitMeshRegions.exe": "d68691bb7b1c0a7ec853186a89b8ea8f7d58a7e427c2ded2c73f69a300aca11f",
+    "checkMesh.exe": "fffeee89f32abbb6c5f81207004003d0fdb95485e501bccf3d2c19dff691b30e",
+    "chtMultiRegionSimpleFoam.exe": "f02404ef99ba4619a146abab17b3d0723be362cd2f8a462c56c539929ccbec5a",
+    "postProcess.exe": "de81d5b554b6bec776dfe36ecd5da936bbce970805fd0feade374ade5938dfc9",
+    "libPstream.dll": "5e9e24016df0ca1de1a2b8b78979e088cda46406a2f084a0777c59778614605d"
+  },
+  "warnings": [
+    "Final pressure linear solve missed both absolute and relative targets; inspect residuals before using this result."
+  ],
+  "summary": "C:\\26\\EDO\\outputs\\pipeline_verified_20261104_02\\summary.json",
+  "finished_utc": "2026-11-04T11:20:53.716553+00:00"
+}

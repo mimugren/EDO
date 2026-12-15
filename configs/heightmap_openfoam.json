@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "pairs": "outputs/heightmap_structured_20261109/pairs",
+  "pair_index": 2110,
+  "footprint_origin_mm": [10.0, 0.0],
+  "footprint_size_mm": [20.0, 20.0],
+  "maximum_extra_height_mm": 10.0,
+  "vertical_cell_mm": 0.5,
+  "upstream_cells": 10,
+  "downstream_cells": 30,
+  "iterations": 2000,
+  "pressure_max_iterations": 1000,
+  "step_timeout_seconds": 7200,
+  "require_pressure_target": true
+}

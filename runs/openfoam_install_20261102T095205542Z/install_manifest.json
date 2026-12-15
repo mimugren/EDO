@@ -1,0 +1,35 @@
+{
+  "record_kind": "installation_or_existing_runtime_verification",
+  "started_utc": "2026-11-02T09:52:05.3311649Z",
+  "finished_utc": "2026-11-02T09:52:05.6211747Z",
+  "project_root": "C:\\26\\EDO",
+  "installation_root": "C:\\26\\EDO\\.tools\\OpenFOAM-v2606",
+  "runtime_existed": true,
+  "installer_executed": false,
+  "verify_only": true,
+  "official_source": "https://dl.openfoam.com/source/latest/OpenFOAM-v2606-windows-mingw.exe",
+  "download_source": "https://netix.dl.sourceforge.net/project/openfoam/v2606/OpenFOAM-v2606-windows-mingw.exe",
+  "installer": {
+    "path": "C:\\26\\EDO\\.tools\\downloads\\OpenFOAM-v2606-windows-mingw.exe",
+    "bytes": 203083004,
+    "sha256": "020321D58B42E1D2AD0B616CDDE17F92503608EDD902388FB8C73E94E9CB1E25",
+    "cache_verified_this_run": true,
+    "hash_basis": "Pinned hash of official package downloaded on 2026-11-02; not a vendor signature"
+  },
+  "serial_library": {
+    "active": "C:\\26\\EDO\\.tools\\OpenFOAM-v2606\\msys64\\home\\ofuser\\OpenFOAM\\OpenFOAM-v2606\\platforms\\win64MingwDPInt32Opt\\bin\\libPstream.dll",
+    "packaged_dummy": "C:\\26\\EDO\\.tools\\OpenFOAM-v2606\\msys64\\home\\ofuser\\OpenFOAM\\OpenFOAM-v2606\\platforms\\win64MingwDPInt32Opt\\bin\\libPstream.dll-dummy",
+    "preserved_mpi_original": "C:\\26\\EDO\\.tools\\OpenFOAM-v2606\\msys64\\home\\ofuser\\OpenFOAM\\OpenFOAM-v2606\\platforms\\win64MingwDPInt32Opt\\bin\\libPstream.dll-msmpi",
+    "dummy_sha256": "5E9E24016DF0CA1DE1A2B8B78979E088CDA46406A2F084A0777C59778614605D",
+    "mpi_sha256": "310E14BEBB7A902976F49F794CEC12F79479B1039FEE2213A3F0B608FEF78811",
+    "active_library_changed_this_run": false
+  },
+  "binary_reported_version": "OpenFOAM-v2606 (2606)",
+  "binary_reported_build": "34e226dfe3-20211220",
+  "binary_reported_architecture": "LSB;label=32;scalar=64",
+  "help_exit_code": 0,
+  "parallel": false,
+  "solver_source_modified": false,
+  "global_environment_modified": false,
+  "wsl_or_drivers_modified": false
+}

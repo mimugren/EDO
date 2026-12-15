@@ -1,0 +1,998 @@
+{
+  "planned": 12,
+  "finished": 12,
+  "eligible": 12,
+  "eligible_vae": 8,
+  "eligible_controls": 0,
+  "eligible_benchmarks": 4,
+  "with_warnings": 8,
+  "requires_review": [],
+  "execution_failures": [],
+  "eligible_objective_spans": {
+    "vae": {
+      "base_max_C": [
+        48.45071104970003,
+        58.50812404730004
+      ],
+      "base_mean_C": [
+        47.57750642360003,
+        57.66793897140002
+      ],
+      "pressure_drop_Pa": [
+        0.7266177999990759,
+        1.3894339999969816
+      ]
+    },
+    "benchmark": {
+      "base_max_C": [
+        35.74167449150002,
+        43.16601845390005
+      ],
+      "base_mean_C": [
+        34.754557685500004,
+        42.24411317830004
+      ],
+      "pressure_drop_Pa": [
+        0.7550963999965461,
+        1.513323599996511
+      ]
+    }
+  },
+  "pareto": [
+    {
+      "id": "alpha_lpd19_10",
+      "kind": "benchmark",
+      "family": "alpha_external_cad",
+      "index": 0,
+      "fin_height_mm": 8,
+      "fin_volume_mm3": 371.875,
+      "cad_fin_volume_mm3": 372.47808062719685,
+      "raster_area_error_pct": -0.1619103669620925,
+      "raster_solid_iou": 0.7477286406236565,
+      "source_fin_count": 10,
+      "source_cad_bbox_mm": [
+        [
+          -9.5000001,
+          -1e-07,
+          -9.5000001
+        ],
+        [
+          9.5000001,
+          10.0000001,
+          9.5000001
+        ]
+      ],
+      "cad_streamwise_axis": "cad_x",
+      "resolution": 64,
+      "source_cad": "outputs\\vae_external_benchmarks_20261209\\sources\\lpd19-10stp.step",
+      "source_archive": "https://www.alphanovatech.com/dxf/lpd19-10stp.zip",
+      "source_archive_sha256": "df6d5f691421853c61118ba09af331684dcb4ed5defed10b4433855b0c02ca9f",
+      "geometry_sha256": "e2f259be8f5a7123e8a72302d02d5b963db7260f9581fce25a51230ffa746676",
+      "datasheet": "https://www.alphanovatech.com/dxf/LPD.pdf#page=4",
+      "base_max_C": 43.16601845390005,
+      "base_mean_C": 42.24411317830004,
+      "pressure_drop_Pa": 0.7550963999965461,
+      "status": "completed",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_external_comparison64_20261209_alpha_lpd19_10_i400\\summary.json",
+      "warnings": [],
+      "solver_elapsed_seconds": 539.0757688000012,
+      "iterations": 400,
+      "relative_mass_imbalance": 8.236709984651348e-12,
+      "relative_advective_energy_difference": 0.0007082847591666219,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_external_comparison64_20261209_alpha_lpd19_10_i400",
+          "status": "completed",
+          "failed_checks": []
+        }
+      ],
+      "pareto": true
+    },
+    {
+      "id": "alpha_lpd19_12",
+      "kind": "benchmark",
+      "family": "alpha_external_cad",
+      "index": 1,
+      "fin_height_mm": 10,
+      "fin_volume_mm3": 480.46875,
+      "cad_fin_volume_mm3": 487.1212961348238,
+      "raster_area_error_pct": -1.3656857517029053,
+      "raster_solid_iou": 0.7537618942243859,
+      "source_fin_count": 10,
+      "source_cad_bbox_mm": [
+        [
+          -9.500000100000024,
+          -9.500000100000024,
+          -1e-07
+        ],
+        [
+          9.500000100000024,
+          9.500000100000024,
+          12.0000001
+        ]
+      ],
+      "cad_streamwise_axis": "cad_x",
+      "resolution": 64,
+      "source_cad": "outputs\\vae_external_benchmarks_20261209\\sources\\lpd19-12stp.step",
+      "source_archive": "https://www.alphanovatech.com/dxf/lpd19-12stp.zip",
+      "source_archive_sha256": "4764ab21e103ee4c0a8cac9ddf4b2cbb20442af9ca9e660e137d60b28c20d38a",
+      "geometry_sha256": "037e4789471b01cda99337fc103ab2b4d534c5a81b97a1dbe7631603d7f108b4",
+      "datasheet": "https://www.alphanovatech.com/dxf/LPD.pdf#page=4",
+      "base_max_C": 40.1804394216,
+      "base_mean_C": 39.258640076300026,
+      "pressure_drop_Pa": 0.8654933999932837,
+      "status": "completed",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_external_comparison64_20261209_alpha_lpd19_12_i400\\summary.json",
+      "warnings": [],
+      "solver_elapsed_seconds": 531.9369340000012,
+      "iterations": 400,
+      "relative_mass_imbalance": 5.089885544133253e-11,
+      "relative_advective_energy_difference": 0.000602145135833269,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_external_comparison64_20261209_alpha_lpd19_12_i400",
+          "status": "completed",
+          "failed_checks": []
+        }
+      ],
+      "pareto": true
+    },
+    {
+      "id": "alpha_ub19_10",
+      "kind": "benchmark",
+      "family": "alpha_external_cad",
+      "index": 2,
+      "fin_height_mm": 8,
+      "fin_volume_mm3": 593.75,
+      "cad_fin_volume_mm3": 574.6627986403689,
+      "raster_area_error_pct": 3.3214611081125556,
+      "raster_solid_iou": 0.7179832355105631,
+      "source_fin_count": 18,
+      "source_cad_bbox_mm": [
+        [
+          -9.5000001,
+          -1e-07,
+          -9.5000001
+        ],
+        [
+          9.5000001,
+          10.0000001,
+          9.5000001
+        ]
+      ],
+      "cad_streamwise_axis": "cad_x",
+      "resolution": 64,
+      "source_cad": "outputs\\vae_external_benchmarks_20261209\\sources\\ub19-10stp.step",
+      "source_archive": "https://www.alphanovatech.com/dxf/ub19-10stp.zip",
+      "source_archive_sha256": "f2eecff8b30b98ca00f88c2320a94ef6013d11cfbd7bae983df84e6d30ee9dd0",
+      "geometry_sha256": "694c064f7a1ec4b6f709aededeae2ac9bade655174c0a9fbfd3d035b61e36fe8",
+      "datasheet": "https://www.alphanovatech.com/dxf/UB.pdf#page=5",
+      "base_max_C": 38.43505987490005,
+      "base_mean_C": 37.42957653760004,
+      "pressure_drop_Pa": 1.2415437000017846,
+      "status": "completed",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_external_comparison64_20261209_alpha_ub19_10_i400\\summary.json",
+      "warnings": [],
+      "solver_elapsed_seconds": 269.2145543000006,
+      "iterations": 400,
+      "relative_mass_imbalance": 1.9852640385502245e-11,
+      "relative_advective_energy_difference": 0.0006095713041666858,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_external_comparison64_20261209_alpha_ub19_10_i400",
+          "status": "completed",
+          "failed_checks": []
+        }
+      ],
+      "pareto": true
+    },
+    {
+      "id": "alpha_ub19_12",
+      "kind": "benchmark",
+      "family": "alpha_external_cad",
+      "index": 3,
+      "fin_height_mm": 10,
+      "fin_volume_mm3": 742.1875,
+      "cad_fin_volume_mm3": 718.493896952923,
+      "raster_area_error_pct": 3.297676312569897,
+      "raster_solid_iou": 0.7178645132346344,
+      "source_fin_count": 18,
+      "source_cad_bbox_mm": [
+        [
+          -9.500000100000024,
+          -9.500000100000024,
+          -1e-07
+        ],
+        [
+          9.500000100000024,
+          9.500000100000024,
+          12.0000001
+        ]
+      ],
+      "cad_streamwise_axis": "cad_x",
+      "resolution": 64,
+      "source_cad": "outputs\\vae_external_benchmarks_20261209\\sources\\ub19-12stp.step",
+      "source_archive": "https://www.alphanovatech.com/dxf/ub19-12stp.zip",
+      "source_archive_sha256": "cd930f095f6d94e1236d4d45f3698d0782b0c8878d7d577713654d8525064fff",
+      "geometry_sha256": "b01863c63c0b3dcfcdee9cae434b3efbdc95e78cc265bcc1fc45956570e3e531",
+      "datasheet": "https://www.alphanovatech.com/dxf/UB.pdf#page=5",
+      "base_max_C": 35.74167449150002,
+      "base_mean_C": 34.754557685500004,
+      "pressure_drop_Pa": 1.513323599996511,
+      "status": "completed",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_external_comparison64_20261209_alpha_ub19_12_i400\\summary.json",
+      "warnings": [],
+      "solver_elapsed_seconds": 526.829537399999,
+      "iterations": 400,
+      "relative_mass_imbalance": 3.8437883113513244e-11,
+      "relative_advective_energy_difference": 0.0005208634858333561,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_external_comparison64_20261209_alpha_ub19_12_i400",
+          "status": "completed",
+          "failed_checks": []
+        }
+      ],
+      "pareto": true
+    },
+    {
+      "id": "g02c14",
+      "kind": "vae",
+      "row": 2,
+      "column": 14,
+      "z0": 0.4537622034549713,
+      "z1": -1.4395314455032349,
+      "index": 4,
+      "fin_volume_mm3": 345.21484375,
+      "height_max_mm": 6,
+      "footprint_fraction": 0.384765625,
+      "geometry_sha256": "97aaa72330702f303425975c9606016d8453707998b16d924bbfba7285869ba1",
+      "native_fin_volume_mm3": 300.48828125,
+      "selection_reasons": [
+        "lowest coarse pressure loss"
+      ],
+      "coarse_fin_volume_mm3": 307.8125,
+      "resolution": 64,
+      "coarse_base_max_C": 62.39055813030001,
+      "coarse_pressure_drop_Pa": 0.6305978000018513,
+      "base_max_C": 58.50812404730004,
+      "base_mean_C": 57.66793897140002,
+      "pressure_drop_Pa": 0.7266177999990759,
+      "status": "completed_with_warnings",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_external_comparison64_20261209_g02c14_i1000\\summary.json",
+      "warnings": [
+        "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+        "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+      ],
+      "solver_elapsed_seconds": 796.2506849000001,
+      "iterations": 1000,
+      "relative_mass_imbalance": 2.9567303541573377e-12,
+      "relative_advective_energy_difference": 0.0012962552658333608,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_external_comparison64_20261209_g02c14_i400",
+          "status": "requires_review",
+          "failed_checks": [
+            "base_temperature_stable_within_0_01_K",
+            "pressure_stable_within_0_001_Pa"
+          ]
+        },
+        {
+          "iterations": 1000,
+          "run_name": "vae_external_comparison64_20261209_g02c14_i1000",
+          "status": "completed_with_warnings",
+          "failed_checks": []
+        }
+      ],
+      "pareto": true
+    }
+  ],
+  "benchmark_frontier": [
+    {
+      "id": "alpha_lpd19_10",
+      "kind": "benchmark",
+      "family": "alpha_external_cad",
+      "index": 0,
+      "fin_height_mm": 8,
+      "fin_volume_mm3": 371.875,
+      "cad_fin_volume_mm3": 372.47808062719685,
+      "raster_area_error_pct": -0.1619103669620925,
+      "raster_solid_iou": 0.7477286406236565,
+      "source_fin_count": 10,
+      "source_cad_bbox_mm": [
+        [
+          -9.5000001,
+          -1e-07,
+          -9.5000001
+        ],
+        [
+          9.5000001,
+          10.0000001,
+          9.5000001
+        ]
+      ],
+      "cad_streamwise_axis": "cad_x",
+      "resolution": 64,
+      "source_cad": "outputs\\vae_external_benchmarks_20261209\\sources\\lpd19-10stp.step",
+      "source_archive": "https://www.alphanovatech.com/dxf/lpd19-10stp.zip",
+      "source_archive_sha256": "df6d5f691421853c61118ba09af331684dcb4ed5defed10b4433855b0c02ca9f",
+      "geometry_sha256": "e2f259be8f5a7123e8a72302d02d5b963db7260f9581fce25a51230ffa746676",
+      "datasheet": "https://www.alphanovatech.com/dxf/LPD.pdf#page=4",
+      "base_max_C": 43.16601845390005,
+      "base_mean_C": 42.24411317830004,
+      "pressure_drop_Pa": 0.7550963999965461,
+      "status": "completed",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_external_comparison64_20261209_alpha_lpd19_10_i400\\summary.json",
+      "warnings": [],
+      "solver_elapsed_seconds": 539.0757688000012,
+      "iterations": 400,
+      "relative_mass_imbalance": 8.236709984651348e-12,
+      "relative_advective_energy_difference": 0.0007082847591666219,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_external_comparison64_20261209_alpha_lpd19_10_i400",
+          "status": "completed",
+          "failed_checks": []
+        }
+      ],
+      "pareto": true
+    },
+    {
+      "id": "alpha_lpd19_12",
+      "kind": "benchmark",
+      "family": "alpha_external_cad",
+      "index": 1,
+      "fin_height_mm": 10,
+      "fin_volume_mm3": 480.46875,
+      "cad_fin_volume_mm3": 487.1212961348238,
+      "raster_area_error_pct": -1.3656857517029053,
+      "raster_solid_iou": 0.7537618942243859,
+      "source_fin_count": 10,
+      "source_cad_bbox_mm": [
+        [
+          -9.500000100000024,
+          -9.500000100000024,
+          -1e-07
+        ],
+        [
+          9.500000100000024,
+          9.500000100000024,
+          12.0000001
+        ]
+      ],
+      "cad_streamwise_axis": "cad_x",
+      "resolution": 64,
+      "source_cad": "outputs\\vae_external_benchmarks_20261209\\sources\\lpd19-12stp.step",
+      "source_archive": "https://www.alphanovatech.com/dxf/lpd19-12stp.zip",
+      "source_archive_sha256": "4764ab21e103ee4c0a8cac9ddf4b2cbb20442af9ca9e660e137d60b28c20d38a",
+      "geometry_sha256": "037e4789471b01cda99337fc103ab2b4d534c5a81b97a1dbe7631603d7f108b4",
+      "datasheet": "https://www.alphanovatech.com/dxf/LPD.pdf#page=4",
+      "base_max_C": 40.1804394216,
+      "base_mean_C": 39.258640076300026,
+      "pressure_drop_Pa": 0.8654933999932837,
+      "status": "completed",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_external_comparison64_20261209_alpha_lpd19_12_i400\\summary.json",
+      "warnings": [],
+      "solver_elapsed_seconds": 531.9369340000012,
+      "iterations": 400,
+      "relative_mass_imbalance": 5.089885544133253e-11,
+      "relative_advective_energy_difference": 0.000602145135833269,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_external_comparison64_20261209_alpha_lpd19_12_i400",
+          "status": "completed",
+          "failed_checks": []
+        }
+      ],
+      "pareto": true
+    },
+    {
+      "id": "alpha_ub19_10",
+      "kind": "benchmark",
+      "family": "alpha_external_cad",
+      "index": 2,
+      "fin_height_mm": 8,
+      "fin_volume_mm3": 593.75,
+      "cad_fin_volume_mm3": 574.6627986403689,
+      "raster_area_error_pct": 3.3214611081125556,
+      "raster_solid_iou": 0.7179832355105631,
+      "source_fin_count": 18,
+      "source_cad_bbox_mm": [
+        [
+          -9.5000001,
+          -1e-07,
+          -9.5000001
+        ],
+        [
+          9.5000001,
+          10.0000001,
+          9.5000001
+        ]
+      ],
+      "cad_streamwise_axis": "cad_x",
+      "resolution": 64,
+      "source_cad": "outputs\\vae_external_benchmarks_20261209\\sources\\ub19-10stp.step",
+      "source_archive": "https://www.alphanovatech.com/dxf/ub19-10stp.zip",
+      "source_archive_sha256": "f2eecff8b30b98ca00f88c2320a94ef6013d11cfbd7bae983df84e6d30ee9dd0",
+      "geometry_sha256": "694c064f7a1ec4b6f709aededeae2ac9bade655174c0a9fbfd3d035b61e36fe8",
+      "datasheet": "https://www.alphanovatech.com/dxf/UB.pdf#page=5",
+      "base_max_C": 38.43505987490005,
+      "base_mean_C": 37.42957653760004,
+      "pressure_drop_Pa": 1.2415437000017846,
+      "status": "completed",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_external_comparison64_20261209_alpha_ub19_10_i400\\summary.json",
+      "warnings": [],
+      "solver_elapsed_seconds": 269.2145543000006,
+      "iterations": 400,
+      "relative_mass_imbalance": 1.9852640385502245e-11,
+      "relative_advective_energy_difference": 0.0006095713041666858,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_external_comparison64_20261209_alpha_ub19_10_i400",
+          "status": "completed",
+          "failed_checks": []
+        }
+      ],
+      "pareto": true
+    },
+    {
+      "id": "alpha_ub19_12",
+      "kind": "benchmark",
+      "family": "alpha_external_cad",
+      "index": 3,
+      "fin_height_mm": 10,
+      "fin_volume_mm3": 742.1875,
+      "cad_fin_volume_mm3": 718.493896952923,
+      "raster_area_error_pct": 3.297676312569897,
+      "raster_solid_iou": 0.7178645132346344,
+      "source_fin_count": 18,
+      "source_cad_bbox_mm": [
+        [
+          -9.500000100000024,
+          -9.500000100000024,
+          -1e-07
+        ],
+        [
+          9.500000100000024,
+          9.500000100000024,
+          12.0000001
+        ]
+      ],
+      "cad_streamwise_axis": "cad_x",
+      "resolution": 64,
+      "source_cad": "outputs\\vae_external_benchmarks_20261209\\sources\\ub19-12stp.step",
+      "source_archive": "https://www.alphanovatech.com/dxf/ub19-12stp.zip",
+      "source_archive_sha256": "cd930f095f6d94e1236d4d45f3698d0782b0c8878d7d577713654d8525064fff",
+      "geometry_sha256": "b01863c63c0b3dcfcdee9cae434b3efbdc95e78cc265bcc1fc45956570e3e531",
+      "datasheet": "https://www.alphanovatech.com/dxf/UB.pdf#page=5",
+      "base_max_C": 35.74167449150002,
+      "base_mean_C": 34.754557685500004,
+      "pressure_drop_Pa": 1.513323599996511,
+      "status": "completed",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_external_comparison64_20261209_alpha_ub19_12_i400\\summary.json",
+      "warnings": [],
+      "solver_elapsed_seconds": 526.829537399999,
+      "iterations": 400,
+      "relative_mass_imbalance": 3.8437883113513244e-11,
+      "relative_advective_energy_difference": 0.0005208634858333561,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_external_comparison64_20261209_alpha_ub19_12_i400",
+          "status": "completed",
+          "failed_checks": []
+        }
+      ],
+      "pareto": true
+    }
+  ],
+  "vae_frontier": [
+    {
+      "id": "g02c14",
+      "kind": "vae",
+      "row": 2,
+      "column": 14,
+      "z0": 0.4537622034549713,
+      "z1": -1.4395314455032349,
+      "index": 4,
+      "fin_volume_mm3": 345.21484375,
+      "height_max_mm": 6,
+      "footprint_fraction": 0.384765625,
+      "geometry_sha256": "97aaa72330702f303425975c9606016d8453707998b16d924bbfba7285869ba1",
+      "native_fin_volume_mm3": 300.48828125,
+      "selection_reasons": [
+        "lowest coarse pressure loss"
+      ],
+      "coarse_fin_volume_mm3": 307.8125,
+      "resolution": 64,
+      "coarse_base_max_C": 62.39055813030001,
+      "coarse_pressure_drop_Pa": 0.6305978000018513,
+      "base_max_C": 58.50812404730004,
+      "base_mean_C": 57.66793897140002,
+      "pressure_drop_Pa": 0.7266177999990759,
+      "status": "completed_with_warnings",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_external_comparison64_20261209_g02c14_i1000\\summary.json",
+      "warnings": [
+        "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+        "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+      ],
+      "solver_elapsed_seconds": 796.2506849000001,
+      "iterations": 1000,
+      "relative_mass_imbalance": 2.9567303541573377e-12,
+      "relative_advective_energy_difference": 0.0012962552658333608,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_external_comparison64_20261209_g02c14_i400",
+          "status": "requires_review",
+          "failed_checks": [
+            "base_temperature_stable_within_0_01_K",
+            "pressure_stable_within_0_001_Pa"
+          ]
+        },
+        {
+          "iterations": 1000,
+          "run_name": "vae_external_comparison64_20261209_g02c14_i1000",
+          "status": "completed_with_warnings",
+          "failed_checks": []
+        }
+      ],
+      "pareto": true
+    },
+    {
+      "id": "g02c20",
+      "kind": "vae",
+      "row": 2,
+      "column": 20,
+      "z0": 1.9599640369415283,
+      "z1": -1.4395314455032349,
+      "index": 5,
+      "fin_volume_mm3": 481.640625,
+      "height_max_mm": 6,
+      "footprint_fraction": 0.470703125,
+      "geometry_sha256": "12e01e131d3768e5da39cbbe6b1a92acf763ef1d71962b3ee645ecd50a4bc47f",
+      "native_fin_volume_mm3": 429.931640625,
+      "selection_reasons": [
+        "lowest coarse Tmax at pressure cap 0.75 Pa"
+      ],
+      "coarse_fin_volume_mm3": 441.40625,
+      "resolution": 64,
+      "coarse_base_max_C": 58.483117289600045,
+      "coarse_pressure_drop_Pa": 0.6973530999966897,
+      "base_max_C": 54.95290067010001,
+      "base_mean_C": 54.143513476800024,
+      "pressure_drop_Pa": 0.794259799993597,
+      "status": "completed_with_warnings",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_external_comparison64_20261209_g02c20_i1000\\summary.json",
+      "warnings": [
+        "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+        "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+      ],
+      "solver_elapsed_seconds": 692.8544877000004,
+      "iterations": 1000,
+      "relative_mass_imbalance": 4.942046978839723e-11,
+      "relative_advective_energy_difference": 0.0011757719716667023,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_external_comparison64_20261209_g02c20_i400",
+          "status": "requires_review",
+          "failed_checks": [
+            "base_temperature_stable_within_0_01_K",
+            "pressure_stable_within_0_001_Pa"
+          ]
+        },
+        {
+          "iterations": 1000,
+          "run_name": "vae_external_comparison64_20261209_g02c20_i1000",
+          "status": "completed_with_warnings",
+          "failed_checks": []
+        }
+      ],
+      "pareto": false
+    },
+    {
+      "id": "g03c14",
+      "kind": "vae",
+      "row": 3,
+      "column": 14,
+      "z0": 0.4537622034549713,
+      "z1": -1.1503493785858154,
+      "index": 6,
+      "fin_volume_mm3": 566.89453125,
+      "height_max_mm": 7,
+      "footprint_fraction": 0.4921875,
+      "geometry_sha256": "f6a6822b5f8f737f6724d80c5798d4f9675b729be13489b313757a51871378e2",
+      "native_fin_volume_mm3": 516.064453125,
+      "selection_reasons": [
+        "lowest coarse Tmax at pressure cap 0.9 Pa"
+      ],
+      "coarse_fin_volume_mm3": 521.09375,
+      "resolution": 64,
+      "coarse_base_max_C": 55.72896255440003,
+      "coarse_pressure_drop_Pa": 0.8577186000038637,
+      "base_max_C": 51.45670176210001,
+      "base_mean_C": 50.62126680610004,
+      "pressure_drop_Pa": 1.0380223999964073,
+      "status": "completed_with_warnings",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_external_comparison64_20261209_g03c14_i1000\\summary.json",
+      "warnings": [
+        "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+        "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+      ],
+      "solver_elapsed_seconds": 832.0349281999988,
+      "iterations": 1000,
+      "relative_mass_imbalance": 1.6980315711336004e-10,
+      "relative_advective_energy_difference": 0.003784496180833282,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_external_comparison64_20261209_g03c14_i400",
+          "status": "requires_review",
+          "failed_checks": [
+            "base_temperature_stable_within_0_01_K",
+            "pressure_stable_within_0_001_Pa"
+          ]
+        },
+        {
+          "iterations": 1000,
+          "run_name": "vae_external_comparison64_20261209_g03c14_i1000",
+          "status": "completed_with_warnings",
+          "failed_checks": []
+        }
+      ],
+      "pareto": false
+    },
+    {
+      "id": "g12c19",
+      "kind": "vae",
+      "row": 12,
+      "column": 19,
+      "z0": 1.4395314455032349,
+      "z1": 0.189118430018425,
+      "index": 7,
+      "fin_volume_mm3": 402.44140625,
+      "height_max_mm": 8,
+      "footprint_fraction": 0.3984375,
+      "geometry_sha256": "a895978cd066a9b546a39a149f3e789c706656a8d1ce9fa600442b8c00e2b1e8",
+      "native_fin_volume_mm3": 359.08203125,
+      "selection_reasons": [
+        "lowest coarse Tmax within 5% of native volume of alpha_lpd19_10"
+      ],
+      "coarse_fin_volume_mm3": 365.234375,
+      "resolution": 64,
+      "coarse_base_max_C": 58.08439596530002,
+      "coarse_pressure_drop_Pa": 0.7700112000020454,
+      "base_max_C": 53.912309975400035,
+      "base_mean_C": 53.01633560090005,
+      "pressure_drop_Pa": 0.9168275999982143,
+      "status": "completed_with_warnings",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_external_comparison64_20261209_g12c19_i1000\\summary.json",
+      "warnings": [
+        "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+        "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+      ],
+      "solver_elapsed_seconds": 835.0412412999995,
+      "iterations": 1000,
+      "relative_mass_imbalance": 5.533397410577796e-11,
+      "relative_advective_energy_difference": 0.0014763170091665798,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_external_comparison64_20261209_g12c19_i400",
+          "status": "requires_review",
+          "failed_checks": [
+            "base_temperature_stable_within_0_01_K",
+            "pressure_stable_within_0_001_Pa"
+          ]
+        },
+        {
+          "iterations": 1000,
+          "run_name": "vae_external_comparison64_20261209_g12c19_i1000",
+          "status": "completed_with_warnings",
+          "failed_checks": []
+        }
+      ],
+      "pareto": false
+    },
+    {
+      "id": "g14c08",
+      "kind": "vae",
+      "row": 14,
+      "column": 8,
+      "z0": -0.3186393678188324,
+      "z1": 0.4537622034549713,
+      "index": 8,
+      "fin_volume_mm3": 613.8671875,
+      "height_max_mm": 9,
+      "footprint_fraction": 0.47265625,
+      "geometry_sha256": "3b25eb67e54b3cac4d2a6203d63d0bbfe06c0784719f9cc02354ac16418bf418",
+      "native_fin_volume_mm3": 564.697265625,
+      "selection_reasons": [
+        "lowest coarse Tmax at pressure cap 1.05 Pa",
+        "lowest coarse Tmax within 5% of native volume of alpha_ub19_10"
+      ],
+      "coarse_fin_volume_mm3": 575.78125,
+      "resolution": 64,
+      "coarse_base_max_C": 54.07296382300001,
+      "coarse_pressure_drop_Pa": 0.9181922999996459,
+      "base_max_C": 49.81899503020003,
+      "base_mean_C": 48.88875338620005,
+      "pressure_drop_Pa": 1.0854330000001937,
+      "status": "completed_with_warnings",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_external_comparison64_20261209_g14c08_i1000\\summary.json",
+      "warnings": [
+        "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+        "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+      ],
+      "solver_elapsed_seconds": 244.50336809999862,
+      "iterations": 1000,
+      "relative_mass_imbalance": 2.787811893695548e-11,
+      "relative_advective_energy_difference": 0.0017197804549999123,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_external_comparison64_20261209_g14c08_i400",
+          "status": "requires_review",
+          "failed_checks": [
+            "base_temperature_stable_within_0_01_K",
+            "pressure_stable_within_0_001_Pa"
+          ]
+        },
+        {
+          "iterations": 1000,
+          "run_name": "vae_external_comparison64_20261209_g14c08_i1000",
+          "status": "completed_with_warnings",
+          "failed_checks": []
+        }
+      ],
+      "pareto": false
+    },
+    {
+      "id": "g18c07",
+      "kind": "vae",
+      "row": 18,
+      "column": 7,
+      "z0": -0.4537622034549713,
+      "z1": 1.1503493785858154,
+      "index": 9,
+      "fin_volume_mm3": 707.6171875,
+      "height_max_mm": 9,
+      "footprint_fraction": 0.46875,
+      "geometry_sha256": "5f963d132ab2ea69f865dc3475d141d53e7de9050e9c72d6b5f21f0363fd0c56",
+      "native_fin_volume_mm3": 662.158203125,
+      "selection_reasons": [
+        "lowest coarse Tmax at pressure cap 1.2 Pa",
+        "lowest coarse Tmax at pressure cap inf Pa"
+      ],
+      "coarse_fin_volume_mm3": 673.046875,
+      "resolution": 64,
+      "coarse_base_max_C": 53.03470345390002,
+      "coarse_pressure_drop_Pa": 1.1099800999945728,
+      "base_max_C": 48.45071104970003,
+      "base_mean_C": 47.57750642360003,
+      "pressure_drop_Pa": 1.3338501999969594,
+      "status": "completed_with_warnings",
+      "summary_path": "C:\\26\\EDO\\outputs\\vae_external_comparison64_20261209_g18c07_i1000\\summary.json",
+      "warnings": [
+        "fluid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification.",
+        "solid: checkMesh reports boundary edge/point-contact topology advisories despite Mesh OK; inspect mesh_topology_advisories. Not a clean manifold surface certification."
+      ],
+      "solver_elapsed_seconds": 835.9485444000002,
+      "iterations": 1000,
+      "relative_mass_imbalance": 7.645354758482501e-11,
+      "relative_advective_energy_difference": 0.006521056265833362,
+      "failed_checks": [],
+      "attempts": [
+        {
+          "iterations": 400,
+          "run_name": "vae_external_comparison64_20261209_g18c07_i400",
+          "status": "requires_review",
+          "failed_checks": [
+            "base_temperature_stable_within_0_01_K",
+            "pressure_stable_within_0_001_Pa"
+          ]
+        },
+        {
+          "iterations": 1000,
+          "run_name": "vae_external_comparison64_20261209_g18c07_i1000",
+          "status": "completed_with_warnings",
+          "failed_checks": []
+        }
+      ],
+      "pareto": false
+    }
+  ],
+  "best_under_pressure_caps": [
+    {
+      "pressure_cap_Pa": 0.6
+    },
+    {
+      "pressure_cap_Pa": 0.65
+    },
+    {
+      "pressure_cap_Pa": 0.7
+    },
+    {
+      "pressure_cap_Pa": 0.75,
+      "vae": {
+        "id": "g02c14",
+        "fin_volume_mm3": 345.21484375,
+        "base_max_C": 58.50812404730004,
+        "base_mean_C": 57.66793897140002,
+        "pressure_drop_Pa": 0.7266177999990759
+      }
+    },
+    {
+      "pressure_cap_Pa": 0.8,
+      "vae": {
+        "id": "g02c20",
+        "fin_volume_mm3": 481.640625,
+        "base_max_C": 54.95290067010001,
+        "base_mean_C": 54.143513476800024,
+        "pressure_drop_Pa": 0.794259799993597
+      },
+      "benchmark": {
+        "id": "alpha_lpd19_10",
+        "fin_volume_mm3": 371.875,
+        "base_max_C": 43.16601845390005,
+        "base_mean_C": 42.24411317830004,
+        "pressure_drop_Pa": 0.7550963999965461
+      }
+    },
+    {
+      "pressure_cap_Pa": 0.9,
+      "vae": {
+        "id": "g02c20",
+        "fin_volume_mm3": 481.640625,
+        "base_max_C": 54.95290067010001,
+        "base_mean_C": 54.143513476800024,
+        "pressure_drop_Pa": 0.794259799993597
+      },
+      "benchmark": {
+        "id": "alpha_lpd19_12",
+        "fin_volume_mm3": 480.46875,
+        "base_max_C": 40.1804394216,
+        "base_mean_C": 39.258640076300026,
+        "pressure_drop_Pa": 0.8654933999932837
+      }
+    },
+    {
+      "pressure_cap_Pa": 1.0,
+      "vae": {
+        "id": "g12c19",
+        "fin_volume_mm3": 402.44140625,
+        "base_max_C": 53.912309975400035,
+        "base_mean_C": 53.01633560090005,
+        "pressure_drop_Pa": 0.9168275999982143
+      },
+      "benchmark": {
+        "id": "alpha_lpd19_12",
+        "fin_volume_mm3": 480.46875,
+        "base_max_C": 40.1804394216,
+        "base_mean_C": 39.258640076300026,
+        "pressure_drop_Pa": 0.8654933999932837
+      }
+    },
+    {
+      "pressure_cap_Pa": 1.1,
+      "vae": {
+        "id": "g14c08",
+        "fin_volume_mm3": 613.8671875,
+        "base_max_C": 49.81899503020003,
+        "base_mean_C": 48.88875338620005,
+        "pressure_drop_Pa": 1.0854330000001937
+      },
+      "benchmark": {
+        "id": "alpha_lpd19_12",
+        "fin_volume_mm3": 480.46875,
+        "base_max_C": 40.1804394216,
+        "base_mean_C": 39.258640076300026,
+        "pressure_drop_Pa": 0.8654933999932837
+      }
+    },
+    {
+      "pressure_cap_Pa": 1.2,
+      "vae": {
+        "id": "g14c08",
+        "fin_volume_mm3": 613.8671875,
+        "base_max_C": 49.81899503020003,
+        "base_mean_C": 48.88875338620005,
+        "pressure_drop_Pa": 1.0854330000001937
+      },
+      "benchmark": {
+        "id": "alpha_lpd19_12",
+        "fin_volume_mm3": 480.46875,
+        "base_max_C": 40.1804394216,
+        "base_mean_C": 39.258640076300026,
+        "pressure_drop_Pa": 0.8654933999932837
+      }
+    },
+    {
+      "pressure_cap_Pa": 1.4,
+      "vae": {
+        "id": "g18c07",
+        "fin_volume_mm3": 707.6171875,
+        "base_max_C": 48.45071104970003,
+        "base_mean_C": 47.57750642360003,
+        "pressure_drop_Pa": 1.3338501999969594
+      },
+      "benchmark": {
+        "id": "alpha_ub19_10",
+        "fin_volume_mm3": 593.75,
+        "base_max_C": 38.43505987490005,
+        "base_mean_C": 37.42957653760004,
+        "pressure_drop_Pa": 1.2415437000017846
+      }
+    },
+    {
+      "pressure_cap_Pa": 1.6,
+      "vae": {
+        "id": "g18c07",
+        "fin_volume_mm3": 707.6171875,
+        "base_max_C": 48.45071104970003,
+        "base_mean_C": 47.57750642360003,
+        "pressure_drop_Pa": 1.3338501999969594
+      },
+      "benchmark": {
+        "id": "alpha_ub19_12",
+        "fin_volume_mm3": 742.1875,
+        "base_max_C": 35.74167449150002,
+        "base_mean_C": 34.754557685500004,
+        "pressure_drop_Pa": 1.513323599996511
+      }
+    }
+  ],
+  "reference_comparison": [
+    {
+      "control": "alpha_lpd19_10",
+      "n_vae_within_5pct_volume": 0,
+      "n_vae_dominate_unrestricted": 0,
+      "matched_vae_dominating": [],
+      "matched_vae_dominated": []
+    },
+    {
+      "control": "alpha_lpd19_12",
+      "n_vae_within_5pct_volume": 1,
+      "n_vae_dominate_unrestricted": 0,
+      "matched_vae_dominating": [],
+      "matched_vae_dominated": []
+    },
+    {
+      "control": "alpha_ub19_10",
+      "n_vae_within_5pct_volume": 2,
+      "n_vae_dominate_unrestricted": 0,
+      "matched_vae_dominating": [],
+      "matched_vae_dominated": []
+    },
+    {
+      "control": "alpha_ub19_12",
+      "n_vae_within_5pct_volume": 2,
+      "n_vae_dominate_unrestricted": 0,
+      "matched_vae_dominating": [],
+      "matched_vae_dominated": []
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "status": "completed",
+  "pairs": 12000,
+  "latent_shape": [
+    12000,
+    128
+  ],
+  "heightmap_shape": [
+    12000,
+    1,
+    64,
+    64
+  ],
+  "representation": "single-channel normalized extra height above base",
+  "gate": 0.05,
+  "checkpoint_sha256": "3ed7682f76982806d3366896e26064967f25c5b0658858e78e0a83d9d3a54201",
+  "dataset_sha256": "17cf24e5e206f9a9b2b4ff121b9b39bf541cb2240e3763785ec1cb4b781a130b",
+  "model_type": "ae_with_deblur",
+  "mapping": "row i of z.npy -> decoder_raw.npy[i] -> gate -> decoder_gated.npy[i]; source shape is not the paired output",
+  "latent_origin": "Encoded dataset rows, no BO and no claim that arbitrary latent coordinates are valid",
+  "device": "cpu",
+  "cuda_build": null,
+  "latent_source_check_max_abs_error": 0.0,
+  "reloaded_decoder_check_max_abs_error": 1.2814998626708984e-06,
+  "verified_indices": [
+    3512,
+    2823,
+    9939,
+    0,
+    1499,
+    2999,
+    4499,
+    5999,
+    7499,
+    8999,
+    10499,
+    11999
+  ],
+  "displayed_indices": [
+    467,
+    1298,
+    2110,
+    2038,
+    4131,
+    5361,
+    7839,
+    7102,
+    9939,
+    9304,
+    10713,
+    10130
+  ],
+  "empty_gated_shapes": 0,
+  "unique_gated_shapes": 12000,
+  "scope": "Organized geometry prior; no thermal performance or fabrication validation."
+}
